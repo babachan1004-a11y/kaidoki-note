@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "sales": [
     { "name": "Amazon ブラックフライデー 先行セール", "start": "2026-11-27", "end": "2026-11-29", "url": "https://www.amazon.co.jp/blackfriday", "note": "11/30から本番" },
     { "name": "Amazon ブラックフライデー 本番", "start": "2026-11-30", "end": "2026-12-07", "url": "https://www.amazon.co.jp/blackfriday", "note": "合計1万円以上でポイント還元（要エントリー）" },
@@ -136,6 +136,25 @@
       "target": 13000, "targetNote": "¥13,000未満",
       "offers": [ { "shop": "Amazon", "price": 14800, "url": "https://www.amazon.co.jp/dp/B09DRTBXH6", "note": "" } ],
       "history": [ { "d": "2026-11-27", "p": 14800 } ], "note": "" },
+
+    { "id": "mini-m6", "cat": "want", "group": "Mac mini",
+      "name": "Mac mini M6 16GB/256GB", "spec": "現行モデル・新品／未使用品",
+      "target": 125000, "targetNote": "¥125,000未満",
+      "offers": [
+        { "shop": "Amazon 新品", "price": 133800, "url": "https://www.amazon.co.jp/dp/B0HGH1RV1L", "note": "BF 参考¥149,800" },
+        { "shop": "イオシス 未使用品", "price": 144800, "url": "https://iosys.co.jp/items?q=Mac+mini+M6", "note": "" }
+      ],
+      "links": [ { "label": "Apple整備済製品（Mac mini）", "url": "https://www.apple.com/jp/shop/refurbished/mac/mac-mini" } ],
+      "history": [ { "d": "2026-11-28", "p": 133800 } ], "note": "今は新品の方が未使用品より安い" },
+    { "id": "mini-m4", "cat": "want", "group": "Mac mini",
+      "name": "Mac mini M4 16GB/256GB", "spec": "1つ前の世代・中古（安さ重視）",
+      "target": 110000, "targetNote": "Aランク以上で¥110,000未満",
+      "offers": [
+        { "shop": "イオシス Aランク", "price": 124800, "url": "https://iosys.co.jp/items?q=Mac+mini+M4", "note": "" },
+        { "shop": "イオシス 未使用品", "price": 134800, "url": "https://iosys.co.jp/items?q=Mac+mini+M4", "note": "" }
+      ],
+      "links": [ { "label": "じゃんぱら", "url": "https://www.janpara.co.jp/sale/search/result/?KEYWORDS=Mac+mini+M4" } ],
+      "history": [ { "d": "2026-11-28", "p": 124800 } ], "note": "目安はAランク以上の値段で判定。使用感ありのBランクなら¥119,800から" },
 
     { "id": "t248r", "cat": "want", "group": "PS5対応ハンコン",
       "name": "Thrustmaster T248R", "spec": "2025/9発売・T248後継",
