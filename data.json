@@ -762,6 +762,102 @@
                                       }
                                   ],
                       "note":  "洗濯◎：手洗い＋洗濯機洗いOKと明記。「洗っても問題なく使えた」レビューあり。★4.3（379件）だが★1が8%。サイズ・操作性・生地の質は賛否あり。安さ重視"
+                  },
+                  {
+                      "id":  "tb-mxergo-s",
+                      "cat":  "want",
+                      "group":  "トラックボール",
+                      "name":  "ロジクール MX ERGO S（Amazon限定 MXTB2d）",
+                      "spec":  "親指・静音・USB-C充電・角度0/20°・2台切替・Mac/Win",
+                      "target":  13500,
+                      "targetNote":  "¥13,500未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  12980,
+                                         "url":  "https://www.amazon.co.jp/dp/B0D9Y1SNQT",
+                                         "note":  "BF"
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-12-01",
+                                          "p":  12980
+                                      }
+                                  ],
+                      "note":  "★4.4（1,196件）★1+2 7%。本命。BFで-26%（通常約¥17,500）。設定ソフト Logi Options+ が必要・充電ケーブルは付属しない"
+                  },
+                  {
+                      "id":  "tb-m575s",
+                      "cat":  "want",
+                      "group":  "トラックボール",
+                      "name":  "ロジクール M575S（Amazon限定 M575SPd）",
+                      "spec":  "親指・静音・単3電池・Bluetooth/Bolt",
+                      "target":  5000,
+                      "targetNote":  "¥5,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  4980,
+                                         "url":  "https://www.amazon.co.jp/dp/B0D9Y1J4NH",
+                                         "note":  "BF"
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-12-01",
+                                          "p":  4980
+                                      }
+                                  ],
+                      "note":  "★4.3（2,850件）★1+2 9%。安さ重視。BFで-29%（通常¥6,983）。標準ボールの操作感はやや物足りないという声あり・慣れが必要"
+                  },
+                  {
+                      "id":  "tb-slimblade-pro",
+                      "cat":  "want",
+                      "group":  "トラックボール",
+                      "name":  "ケンジントン SlimBlade Pro",
+                      "spec":  "人差し指・大玉・ボール回転でスクロール・充電式",
+                      "target":  10000,
+                      "targetNote":  "¥10,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  11076,
+                                         "url":  "https://www.amazon.co.jp/dp/B0C5QP55YX",
+                                         "note":  "BF"
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-12-01",
+                                          "p":  11076
+                                      }
+                                  ],
+                      "note":  "★4.2（526件）★1+2 12%。クリック音・シングルクリックの挙動に不満の声"
+                  },
+                  {
+                      "id":  "tb-expert-mouse",
+                      "cat":  "want",
+                      "group":  "トラックボール",
+                      "name":  "ケンジントン Expert Mouse ワイヤレス K72359JP",
+                      "spec":  "人差し指・55mm大玉・スクロールリング",
+                      "target":  9500,
+                      "targetNote":  "¥9,500未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  10913,
+                                         "url":  "https://www.amazon.co.jp/dp/B01BXS17N6",
+                                         "note":  "BF"
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-12-01",
+                                          "p":  10913
+                                      }
+                                  ],
+                      "note":  "★4.2（740件）★1+2 8%。スクロールリングに個体差あり"
                   }
               ]
 }
