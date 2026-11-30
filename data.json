@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-11-30",
+    "updated":  "2026-12-01",
     "sales":  [
                   {
                       "name":  "Amazon ブラックフライデー 先行セール",
@@ -35,6 +35,13 @@
                       "end":  "2026-11-30",
                       "url":  "https://suisavon.jp/Page/news_20261101_monthly.aspx",
                       "note":  "洗顔＋化粧水＋クリームのセット。送料無料ライン超え"
+                  },
+                  {
+                      "name":  "楽天スーパーSALE",
+                      "start":  "2026-12-04",
+                      "end":  "2026-12-11",
+                      "url":  "https://event.rakuten.co.jp/campaign/supersale/",
+                      "note":  "12/4 20:00〜12/11 01:59。エントリー必須。楽天モバイル先行 12/3 20:00〜"
                   }
               ],
     "items":  [
@@ -200,9 +207,9 @@
                                      },
                                      {
                                          "shop":  "Amazon",
-                                         "price":  1180,
+                                         "price":  1003,
                                          "url":  "https://www.amazon.co.jp/dp/B0CJQNTT8Q",
-                                         "note":  ""
+                                         "note":  "¥1,180 − 15%クーポン"
                                      }
                                  ],
                       "last":  null,
@@ -215,6 +222,10 @@
                                       {
                                           "d":  "2026-11-24",
                                           "p":  1126
+                                      },
+                                      {
+                                          "d":  "2026-12-01",
+                                          "p":  1003
                                       }
                                   ]
                   },
@@ -289,14 +300,18 @@
                                      },
                                      {
                                          "shop":  "Amazon",
-                                         "price":  29980,
+                                         "price":  27981,
                                          "url":  "https://www.amazon.co.jp/dp/B0HFVZ4Y22",
-                                         "note":  ""
+                                         "note":  "BF"
                                      }
                                  ],
                       "history":  [
                                       {
                                           "d":  "2026-11-27",
+                                          "p":  27979
+                                      },
+                                      {
+                                          "d":  "2026-12-01",
                                           "p":  27979
                                       }
                                   ],
@@ -321,12 +336,16 @@
                                          "shop":  "Amazon 黒",
                                          "price":  28081,
                                          "url":  "https://www.amazon.co.jp/dp/B0BZ35CX26",
-                                         "note":  ""
+                                         "note":  "黒 BF"
                                      }
                                  ],
                       "history":  [
                                       {
                                           "d":  "2026-11-27",
+                                          "p":  21780
+                                      },
+                                      {
+                                          "d":  "2026-12-01",
                                           "p":  21780
                                       }
                                   ],
@@ -343,15 +362,19 @@
                       "offers":  [
                                      {
                                          "shop":  "Amazon",
-                                         "price":  29900,
+                                         "price":  25900,
                                          "url":  "https://www.amazon.co.jp/dp/B0DDPLWGWQ",
-                                         "note":  ""
+                                         "note":  "¥29,900 − ¥4,000クーポン"
                                      }
                                  ],
                       "history":  [
                                       {
                                           "d":  "2026-11-27",
                                           "p":  29900
+                                      },
+                                      {
+                                          "d":  "2026-12-01",
+                                          "p":  25900
                                       }
                                   ],
                       "note":  ""
@@ -397,7 +420,7 @@
                       "offers":  [
                                      {
                                          "shop":  "Amazon",
-                                         "price":  30101,
+                                         "price":  31509,
                                          "url":  "https://www.amazon.co.jp/dp/B0D1N1YZL1",
                                          "note":  ""
                                      }
@@ -406,6 +429,10 @@
                                       {
                                           "d":  "2026-11-27",
                                           "p":  30101
+                                      },
+                                      {
+                                          "d":  "2026-12-01",
+                                          "p":  31509
                                       }
                                   ],
                       "note":  ""
@@ -421,15 +448,19 @@
                       "offers":  [
                                      {
                                          "shop":  "Amazon",
-                                         "price":  31800,
+                                         "price":  24700,
                                          "url":  "https://www.amazon.co.jp/dp/B09J4R54WL",
-                                         "note":  ""
+                                         "note":  "BF 新品・DC-LIFE販売(Prime)"
                                      }
                                  ],
                       "history":  [
                                       {
                                           "d":  "2026-11-27",
                                           "p":  31800
+                                      },
+                                      {
+                                          "d":  "2026-12-01",
+                                          "p":  24700
                                       }
                                   ],
                       "note":  ""
@@ -445,7 +476,7 @@
                       "offers":  [
                                      {
                                          "shop":  "Amazon",
-                                         "price":  13000,
+                                         "price":  13636,
                                          "url":  "https://www.amazon.co.jp/dp/B098JYML3Y",
                                          "note":  ""
                                      }
@@ -454,6 +485,10 @@
                                       {
                                           "d":  "2026-11-27",
                                           "p":  13000
+                                      },
+                                      {
+                                          "d":  "2026-12-01",
+                                          "p":  13636
                                       }
                                   ],
                       "note":  ""
