@@ -1,180 +1,732 @@
 {
-  "updated": "2026-11-28",
-  "sales": [
-    { "name": "Amazon ブラックフライデー 先行セール", "start": "2026-11-27", "end": "2026-11-29", "url": "https://www.amazon.co.jp/blackfriday", "note": "11/30から本番" },
-    { "name": "Amazon ブラックフライデー 本番", "start": "2026-11-30", "end": "2026-12-07", "url": "https://www.amazon.co.jp/blackfriday", "note": "合計1万円以上でポイント還元（要エントリー）" },
-    { "name": "Yahoo!ショッピング ブラックフライデー", "start": "2026-11-22", "end": "2026-11-30", "url": "https://shopping.yahoo.co.jp/", "note": "11/30 01:59まで" },
-    { "name": "首里石鹸 冬の保湿応援キャンペーン", "start": "2026-11-07", "end": "2026-11-30", "url": "https://suisavon.jp/Page/news_20261107_winter_moisturizing.aspx", "note": "会員1回最大¥500引き。洗顔・化粧水は対象外" },
-    { "name": "首里石鹸 11月マンスリー 素肌潤いセット", "start": "2026-11-01", "end": "2026-11-30", "url": "https://suisavon.jp/Page/news_20261101_monthly.aspx", "note": "洗顔＋化粧水＋クリームのセット。送料無料ライン超え" }
-  ],
-  "items": [
-    {
-      "id": "shuri-wash", "cat": "daily", "group": "首里石鹸",
-      "name": "ホワイトマリンクレイ 洗顔石鹸 チューブ200g",
-      "spec": "海風 / 月下美人の香り",
-      "target": null,
-      "targetNote": "単品割引・ポイント増・BUY3 GET1・送料無料になるセットのとき",
-      "offers": [ { "shop": "首里石鹸 公式", "price": 3542, "url": "https://suisavon.jp/", "note": "¥8,800未満は送料¥880" } ],
-      "last": { "date": "2026-10-06", "price": 3542, "shop": "首里石鹸 公式" },
-      "next": "2027年2〜4月ごろ",
-      "note": "値引きはほぼない。狙い目は毎年10/1〜4の創業祭ポイント5倍（誕生月500ptと重なる）とBUY3 GET1。",
-      "links": [ { "label": "お知らせ一覧", "url": "https://suisavon.jp/Form/NewsList.aspx" } ],
-      "history": []
-    },
-    {
-      "id": "shuri-lotion", "cat": "daily", "group": "首里石鹸",
-      "name": "淡雫スキンケアローション Moist / 泡盛酒かす＆淡雫",
-      "spec": "化粧水",
-      "target": null,
-      "targetNote": "単品割引・ポイント増・送料無料になるセットのとき",
-      "offers": [ { "shop": "首里石鹸 公式", "price": 3300, "url": "https://suisavon.jp/Form/Product/ProductList.aspx?cat=100015", "note": "会員限定価格" } ],
-      "last": { "date": "2026-10-06", "price": 3278, "shop": "首里石鹸 公式" },
-      "next": "2027年2月ごろ",
-      "note": "約4か月ごとに購入。洗顔とまとめて¥8,800を超えると送料無料。",
-      "links": [],
-      "history": []
-    },
-    {
-      "id": "nivea-foam", "cat": "daily", "group": "シェービング",
-      "name": "ニベアメン リッチシェービングフォーム 245g×3個",
-      "spec": "お気に入り",
-      "target": 1280,
-      "targetNote": "1本あたり¥427未満",
-      "offers": [ { "shop": "Amazon", "price": 1713, "url": "https://www.amazon.co.jp/dp/B0DK1ZK3F8", "note": "" } ],
-      "last": { "date": "2026-04-05", "price": 1423, "shop": "Amazon" },
-      "next": "2026年末〜2027年初め",
-      "note": "",
-      "links": [],
-      "history": [ { "d": "2026-04-05", "p": 1423 }, { "d": "2026-11-27", "p": 1713 } ]
-    },
-    {
-      "id": "labs-blade", "cat": "daily", "group": "シェービング",
-      "name": "ジレットラボ 角質除去バー搭載 替刃",
-      "spec": "ラボ専用のみ（プログライド等は不可の可能性）",
-      "target": 500, "unit": "個",
-      "targetNote": "1個あたり¥500未満",
-      "offers": [
-        { "shop": "Amazon 12個", "price": 6200, "qty": 12, "url": "https://www.amazon.co.jp/dp/B0DBLJJ8FW", "note": "" },
-        { "shop": "Amazon 6個", "price": 4534, "qty": 6, "url": "https://www.amazon.co.jp/dp/B0BVT7CKTD", "note": "" },
-        { "shop": "価格.com 4個", "price": 2920, "qty": 4, "url": "https://search.kakaku.com/%E3%82%B8%E3%83%AC%E3%83%83%E3%83%88%E3%83%A9%E3%83%9C%20%E6%9B%BF%E5%88%83/", "note": "楽天" }
-      ],
-      "last": null,
-      "next": "替刃は未購入。本体付属の1個だけなので早めに",
-      "note": "本体は2025/10に楽天24で購入。",
-      "links": [],
-      "history": [ { "d": "2026-11-27", "p": 517 } ]
-    },
-    {
-      "id": "silcot", "cat": "daily", "group": "ウェットティッシュ",
-      "name": "シルコット ノンアルコール除菌 詰替 43枚×8個",
-      "spec": "344枚。大容量（4セット・ケース）は対象外",
-      "target": 1000,
-      "targetNote": "8個入1セットで¥1,000未満（クーポン後OK）",
-      "offers": [
-        { "shop": "楽天24", "price": 1126, "url": "https://search.rakuten.co.jp/search/mall/%E3%82%B7%E3%83%AB%E3%82%B3%E3%83%83%E3%83%88+%E9%99%A4%E8%8F%8C+%E3%83%8E%E3%83%B3%E3%82%A2%E3%83%AB%E3%82%B3%E3%83%BC%E3%83%AB+%E8%A9%B0%E6%9B%BF/", "note": "クーポン後" },
-        { "shop": "Amazon", "price": 1180, "url": "https://www.amazon.co.jp/dp/B0CJQNTT8Q", "note": "" }
-      ],
-      "last": null,
-      "next": "",
-      "note": "過去はピュアウォーター（除菌ではない）を購入。",
-      "links": [],
-      "history": [ { "d": "2026-11-24", "p": 1126 } ]
-    },
+    "updated":  "2026-11-30",
+    "sales":  [
+                  {
+                      "name":  "Amazon ブラックフライデー 先行セール",
+                      "start":  "2026-11-27",
+                      "end":  "2026-11-29",
+                      "url":  "https://www.amazon.co.jp/blackfriday",
+                      "note":  "11/30から本番"
+                  },
+                  {
+                      "name":  "Amazon ブラックフライデー 本番",
+                      "start":  "2026-11-30",
+                      "end":  "2026-12-07",
+                      "url":  "https://www.amazon.co.jp/blackfriday",
+                      "note":  "合計1万円以上でポイント還元（要エントリー）"
+                  },
+                  {
+                      "name":  "Yahoo!ショッピング ブラックフライデー",
+                      "start":  "2026-11-22",
+                      "end":  "2026-11-30",
+                      "url":  "https://shopping.yahoo.co.jp/",
+                      "note":  "11/30 01:59まで"
+                  },
+                  {
+                      "name":  "首里石鹸 冬の保湿応援キャンペーン",
+                      "start":  "2026-11-07",
+                      "end":  "2026-11-30",
+                      "url":  "https://suisavon.jp/Page/news_20261107_winter_moisturizing.aspx",
+                      "note":  "会員1回最大¥500引き。洗顔・化粧水は対象外"
+                  },
+                  {
+                      "name":  "首里石鹸 11月マンスリー 素肌潤いセット",
+                      "start":  "2026-11-01",
+                      "end":  "2026-11-30",
+                      "url":  "https://suisavon.jp/Page/news_20261101_monthly.aspx",
+                      "note":  "洗顔＋化粧水＋クリームのセット。送料無料ライン超え"
+                  }
+              ],
+    "items":  [
+                  {
+                      "id":  "shuri-wash",
+                      "cat":  "daily",
+                      "group":  "首里石鹸",
+                      "name":  "ホワイトマリンクレイ 洗顔石鹸 チューブ200g",
+                      "spec":  "海風 / 月下美人の香り",
+                      "target":  null,
+                      "targetNote":  "単品割引・ポイント増・BUY3 GET1・送料無料になるセットのとき",
+                      "offers":  [
+                                     {
+                                         "shop":  "首里石鹸 公式",
+                                         "price":  3542,
+                                         "url":  "https://suisavon.jp/",
+                                         "note":  "¥8,800未満は送料¥880"
+                                     }
+                                 ],
+                      "last":  {
+                                   "date":  "2026-10-06",
+                                   "price":  3542,
+                                   "shop":  "首里石鹸 公式"
+                               },
+                      "next":  "2027年2〜4月ごろ",
+                      "note":  "値引きはほぼない。狙い目は毎年10/1〜4の創業祭ポイント5倍（誕生月500ptと重なる）とBUY3 GET1。",
+                      "links":  [
+                                    {
+                                        "label":  "お知らせ一覧",
+                                        "url":  "https://suisavon.jp/Form/NewsList.aspx"
+                                    }
+                                ],
+                      "history":  [
 
-    { "id": "raiju-v3", "cat": "want", "group": "PS5 背面ボタン付きコントローラー",
-      "name": "Razer Raiju V3 Pro", "spec": "PS5公式ライセンス・背面4＋2・TMRスティック・無線36時間",
-      "target": 25000, "targetNote": "¥25,000未満",
-      "offers": [
-        { "shop": "Amazon 黒", "price": 26280, "url": "https://www.amazon.co.jp/dp/B0FW7NZ1K2", "note": "BF先行 定価¥32,980" },
-        { "shop": "Amazon 白", "price": 26280, "url": "https://www.amazon.co.jp/dp/B0FW76GPDD", "note": "BF先行" }
-      ], "history": [ { "d": "2026-11-27", "p": 26280 } ], "note": "" },
-    { "id": "victrix-bfg", "cat": "want", "group": "PS5 背面ボタン付きコントローラー",
-      "name": "Victrix Pro BFG（PS5）", "spec": "SONY公式ライセンス・モジュール交換式",
-      "target": 19000, "targetNote": "¥19,000未満",
-      "offers": [ { "shop": "Amazon", "price": 20800, "url": "https://www.amazon.co.jp/dp/B0B9LDPXBF", "note": "BF 参考¥26,928" } ],
-      "history": [ { "d": "2026-11-27", "p": 20800 } ], "note": "" },
-    { "id": "dse", "cat": "want", "group": "PS5 背面ボタン付きコントローラー",
-      "name": "SONY DualSense Edge CFI-ZCP2J", "spec": "純正。ハプティクス・アダプティブトリガー対応",
-      "target": 26000, "targetNote": "¥26,000未満",
-      "offers": [
-        { "shop": "価格.com", "price": 27979, "url": "https://search.kakaku.com/DualSense%20Edge/", "note": "" },
-        { "shop": "Amazon", "price": 29980, "url": "https://www.amazon.co.jp/dp/B0HFVZ4Y22", "note": "" }
-      ], "history": [ { "d": "2026-11-27", "p": 27979 } ], "note": "" },
-    { "id": "wolverine-v2", "cat": "want", "group": "PS5 背面ボタン付きコントローラー",
-      "name": "Razer Wolverine V2 Pro", "spec": "PS5公式ライセンス・旧世代（2023）",
-      "target": 20000, "targetNote": "白で¥20,000未満",
-      "offers": [ { "shop": "価格.com 白", "price": 21780, "url": "https://search.kakaku.com/Razer%20Wolverine%20V2%20Pro/", "note": "" }, { "shop": "Amazon 黒", "price": 28081, "url": "https://www.amazon.co.jp/dp/B0BZ35CX26", "note": "" } ],
-      "history": [ { "d": "2026-11-27", "p": 21780 } ], "note": "" },
-    { "id": "nacon-r5", "cat": "want", "group": "PS5 背面ボタン付きコントローラー",
-      "name": "NACON Revolution 5 Pro", "spec": "SONYライセンス",
-      "target": 25000, "targetNote": "¥25,000未満",
-      "offers": [ { "shop": "Amazon", "price": 29900, "url": "https://www.amazon.co.jp/dp/B0DDPLWGWQ", "note": "" } ],
-      "history": [ { "d": "2026-11-27", "p": 29900 } ], "note": "" },
+                                  ]
+                  },
+                  {
+                      "id":  "shuri-lotion",
+                      "cat":  "daily",
+                      "group":  "首里石鹸",
+                      "name":  "淡雫スキンケアローション Moist / 泡盛酒かす＆淡雫",
+                      "spec":  "化粧水",
+                      "target":  null,
+                      "targetNote":  "単品割引・ポイント増・送料無料になるセットのとき",
+                      "offers":  [
+                                     {
+                                         "shop":  "首里石鹸 公式",
+                                         "price":  3300,
+                                         "url":  "https://suisavon.jp/Form/Product/ProductList.aspx?cat=100015",
+                                         "note":  "会員限定価格"
+                                     }
+                                 ],
+                      "last":  {
+                                   "date":  "2026-10-06",
+                                   "price":  3278,
+                                   "shop":  "首里石鹸 公式"
+                               },
+                      "next":  "2027年2月ごろ",
+                      "note":  "約4か月ごとに購入。洗顔とまとめて¥8,800を超えると送料無料。",
+                      "links":  [
 
-    { "id": "sc-gn01", "cat": "want", "group": "ネックスピーカー",
-      "name": "Panasonic SC-GN01", "spec": "ゲーミング・有線",
-      "target": 17000, "targetNote": "¥17,000未満",
-      "offers": [ { "shop": "価格.com", "price": 19642, "url": "https://search.kakaku.com/SC-GN01/", "note": "" }, { "shop": "Amazon", "price": 21985, "url": "https://www.amazon.co.jp/dp/B09PTTNSNT", "note": "" } ],
-      "history": [ { "d": "2026-11-27", "p": 19642 } ], "note": "" },
-    { "id": "ht-an7", "cat": "want", "group": "ネックスピーカー",
-      "name": "SONY HT-AN7", "spec": "BRAVIA Theatre U・ワイヤレス",
-      "target": 28000, "targetNote": "¥28,000未満",
-      "offers": [ { "shop": "Amazon", "price": 30101, "url": "https://www.amazon.co.jp/dp/B0D1N1YZL1", "note": "" } ],
-      "history": [ { "d": "2026-11-27", "p": 30101 } ], "note": "" },
-    { "id": "srs-ns7", "cat": "want", "group": "ネックスピーカー",
-      "name": "SONY SRS-NS7", "spec": "ワイヤレス・360立体音響",
-      "target": 28000, "targetNote": "¥28,000未満",
-      "offers": [ { "shop": "Amazon", "price": 31800, "url": "https://www.amazon.co.jp/dp/B09J4R54WL", "note": "" } ],
-      "history": [ { "d": "2026-11-27", "p": 31800 } ], "note": "" },
-    { "id": "srs-nb10", "cat": "want", "group": "ネックスピーカー",
-      "name": "SONY SRS-NB10", "spec": "ワイヤレス・通話向け",
-      "target": 13000, "targetNote": "¥13,000未満",
-      "offers": [ { "shop": "Amazon", "price": 13000, "url": "https://www.amazon.co.jp/dp/B098JYML3Y", "note": "" } ],
-      "history": [ { "d": "2026-11-27", "p": 13000 } ], "note": "" },
-    { "id": "sc-wn10", "cat": "want", "group": "ネックスピーカー",
-      "name": "Panasonic SC-WN10", "spec": "ワイヤレス",
-      "target": 13000, "targetNote": "¥13,000未満",
-      "offers": [ { "shop": "Amazon", "price": 14800, "url": "https://www.amazon.co.jp/dp/B09DRTBXH6", "note": "" } ],
-      "history": [ { "d": "2026-11-27", "p": 14800 } ], "note": "" },
+                                ],
+                      "history":  [
 
-    { "id": "mini-m6", "cat": "want", "group": "Mac mini",
-      "name": "Mac mini M6 16GB/256GB", "spec": "現行モデル・新品／未使用品",
-      "target": 125000, "targetNote": "¥125,000未満",
-      "offers": [
-        { "shop": "Amazon 新品", "price": 133800, "url": "https://www.amazon.co.jp/dp/B0HGH1RV1L", "note": "BF 参考¥149,800" },
-        { "shop": "イオシス 未使用品", "price": 144800, "url": "https://iosys.co.jp/items?q=Mac+mini+M6", "note": "" }
-      ],
-      "links": [ { "label": "Apple整備済製品（Mac mini）", "url": "https://www.apple.com/jp/shop/refurbished/mac/mac-mini" } ],
-      "history": [ { "d": "2026-11-28", "p": 133800 } ], "note": "今は新品の方が未使用品より安い" },
-    { "id": "mini-m4", "cat": "want", "group": "Mac mini",
-      "name": "Mac mini M4 16GB/256GB", "spec": "1つ前の世代・中古（安さ重視）",
-      "target": 110000, "targetNote": "Aランク以上で¥110,000未満",
-      "offers": [
-        { "shop": "イオシス Aランク", "price": 124800, "url": "https://iosys.co.jp/items?q=Mac+mini+M4", "note": "" },
-        { "shop": "イオシス 未使用品", "price": 134800, "url": "https://iosys.co.jp/items?q=Mac+mini+M4", "note": "" }
-      ],
-      "links": [ { "label": "じゃんぱら", "url": "https://www.janpara.co.jp/sale/search/result/?KEYWORDS=Mac+mini+M4" } ],
-      "history": [ { "d": "2026-11-28", "p": 124800 } ], "note": "目安はAランク以上の値段で判定。使用感ありのBランクなら¥119,800から" },
+                                  ]
+                  },
+                  {
+                      "id":  "nivea-foam",
+                      "cat":  "daily",
+                      "group":  "シェービング",
+                      "name":  "ニベアメン リッチシェービングフォーム 245g×3個",
+                      "spec":  "お気に入り",
+                      "target":  1280,
+                      "targetNote":  "1本あたり¥427未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  1713,
+                                         "url":  "https://www.amazon.co.jp/dp/B0DK1ZK3F8",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "last":  {
+                                   "date":  "2026-04-05",
+                                   "price":  1423,
+                                   "shop":  "Amazon"
+                               },
+                      "next":  "2026年末〜2027年初め",
+                      "note":  "",
+                      "links":  [
 
-    { "id": "t248r", "cat": "want", "group": "PS5対応ハンコン",
-      "name": "Thrustmaster T248R", "spec": "2025/9発売・T248後継",
-      "target": 28000, "targetNote": "¥28,000未満",
-      "offers": [ { "shop": "Amazon", "price": 31000, "url": "https://www.amazon.co.jp/dp/B0FPQKS5J9", "note": "" } ],
-      "history": [ { "d": "2026-11-27", "p": 31000 } ], "note": "" },
-    { "id": "g29", "cat": "want", "group": "PS5対応ハンコン",
-      "name": "Logicool G29（Amazon限定）", "spec": "LPRC-15000d",
-      "target": 28000, "targetNote": "¥28,000未満",
-      "offers": [ { "shop": "Amazon", "price": 32800, "url": "https://www.amazon.co.jp/dp/B07B9HR5CR", "note": "BF 過去¥50,500" } ],
-      "history": [ { "d": "2026-11-27", "p": 32800 } ], "note": "" },
-    { "id": "g923", "cat": "want", "group": "PS5対応ハンコン",
-      "name": "Logicool G923（PS版）", "spec": "TRUEFORCE",
-      "target": 38000, "targetNote": "¥38,000未満",
-      "offers": [ { "shop": "価格.com", "price": 42687, "url": "https://search.kakaku.com/G923/", "note": "" }, { "shop": "Amazon", "price": 43118, "url": "https://www.amazon.co.jp/dp/B08GFKV3SH", "note": "" } ],
-      "history": [ { "d": "2026-11-27", "p": 42687 } ], "note": "" },
-    { "id": "t128", "cat": "want", "group": "PS5対応ハンコン",
-      "name": "Thrustmaster T128（入門）", "spec": "",
-      "target": 24000, "targetNote": "¥24,000未満",
-      "offers": [ { "shop": "Amazon", "price": 28282, "url": "https://www.amazon.co.jp/dp/B0BNH8HXLG", "note": "" } ],
-      "history": [ { "d": "2026-11-27", "p": 28282 } ], "note": "" }
-  ]
+                                ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-04-05",
+                                          "p":  1423
+                                      },
+                                      {
+                                          "d":  "2026-11-27",
+                                          "p":  1713
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "labs-blade",
+                      "cat":  "daily",
+                      "group":  "シェービング",
+                      "name":  "ジレットラボ 角質除去バー搭載 替刃",
+                      "spec":  "ラボ専用のみ（プログライド等は不可の可能性）",
+                      "target":  500,
+                      "unit":  "個",
+                      "targetNote":  "1個あたり¥500未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon 12個",
+                                         "price":  6200,
+                                         "qty":  12,
+                                         "url":  "https://www.amazon.co.jp/dp/B0DBLJJ8FW",
+                                         "note":  ""
+                                     },
+                                     {
+                                         "shop":  "Amazon 6個",
+                                         "price":  4534,
+                                         "qty":  6,
+                                         "url":  "https://www.amazon.co.jp/dp/B0BVT7CKTD",
+                                         "note":  ""
+                                     },
+                                     {
+                                         "shop":  "価格.com 4個",
+                                         "price":  2920,
+                                         "qty":  4,
+                                         "url":  "https://search.kakaku.com/%E3%82%B8%E3%83%AC%E3%83%83%E3%83%88%E3%83%A9%E3%83%9C%20%E6%9B%BF%E5%88%83/",
+                                         "note":  "楽天"
+                                     }
+                                 ],
+                      "last":  null,
+                      "next":  "替刃は未購入。本体付属の1個だけなので早めに",
+                      "note":  "本体は2025/10に楽天24で購入。",
+                      "links":  [
+
+                                ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-11-27",
+                                          "p":  517
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "silcot",
+                      "cat":  "daily",
+                      "group":  "ウェットティッシュ",
+                      "name":  "シルコット ノンアルコール除菌 詰替 43枚×8個",
+                      "spec":  "344枚。大容量（4セット・ケース）は対象外",
+                      "target":  1000,
+                      "targetNote":  "8個入1セットで¥1,000未満（クーポン後OK）",
+                      "offers":  [
+                                     {
+                                         "shop":  "楽天24",
+                                         "price":  1126,
+                                         "url":  "https://search.rakuten.co.jp/search/mall/%E3%82%B7%E3%83%AB%E3%82%B3%E3%83%83%E3%83%88+%E9%99%A4%E8%8F%8C+%E3%83%8E%E3%83%B3%E3%82%A2%E3%83%AB%E3%82%B3%E3%83%BC%E3%83%AB+%E8%A9%B0%E6%9B%BF/",
+                                         "note":  "クーポン後"
+                                     },
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  1180,
+                                         "url":  "https://www.amazon.co.jp/dp/B0CJQNTT8Q",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "last":  null,
+                      "next":  "",
+                      "note":  "過去はピュアウォーター（除菌ではない）を購入。",
+                      "links":  [
+
+                                ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-11-24",
+                                          "p":  1126
+                                      }
+                                  ]
+                  },
+                  {
+                      "id":  "raiju-v3",
+                      "cat":  "want",
+                      "group":  "PS5 背面ボタン付きコントローラー",
+                      "name":  "Razer Raiju V3 Pro",
+                      "spec":  "PS5公式ライセンス・背面4＋2・TMRスティック・無線36時間",
+                      "target":  25000,
+                      "targetNote":  "¥25,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon 黒",
+                                         "price":  26280,
+                                         "url":  "https://www.amazon.co.jp/dp/B0FW7NZ1K2",
+                                         "note":  "BF先行 定価¥32,980"
+                                     },
+                                     {
+                                         "shop":  "Amazon 白",
+                                         "price":  26280,
+                                         "url":  "https://www.amazon.co.jp/dp/B0FW76GPDD",
+                                         "note":  "BF先行"
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-11-27",
+                                          "p":  26280
+                                      }
+                                  ],
+                      "note":  ""
+                  },
+                  {
+                      "id":  "victrix-bfg",
+                      "cat":  "want",
+                      "group":  "PS5 背面ボタン付きコントローラー",
+                      "name":  "Victrix Pro BFG（PS5）",
+                      "spec":  "SONY公式ライセンス・モジュール交換式",
+                      "target":  19000,
+                      "targetNote":  "¥19,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  20800,
+                                         "url":  "https://www.amazon.co.jp/dp/B0B9LDPXBF",
+                                         "note":  "BF 参考¥26,928"
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-11-27",
+                                          "p":  20800
+                                      }
+                                  ],
+                      "note":  ""
+                  },
+                  {
+                      "id":  "dse",
+                      "cat":  "want",
+                      "group":  "PS5 背面ボタン付きコントローラー",
+                      "name":  "SONY DualSense Edge CFI-ZCP2J",
+                      "spec":  "純正。ハプティクス・アダプティブトリガー対応",
+                      "target":  26000,
+                      "targetNote":  "¥26,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "価格.com",
+                                         "price":  27979,
+                                         "url":  "https://search.kakaku.com/DualSense%20Edge/",
+                                         "note":  ""
+                                     },
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  29980,
+                                         "url":  "https://www.amazon.co.jp/dp/B0HFVZ4Y22",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-11-27",
+                                          "p":  27979
+                                      }
+                                  ],
+                      "note":  ""
+                  },
+                  {
+                      "id":  "wolverine-v2",
+                      "cat":  "want",
+                      "group":  "PS5 背面ボタン付きコントローラー",
+                      "name":  "Razer Wolverine V2 Pro",
+                      "spec":  "PS5公式ライセンス・旧世代（2023）",
+                      "target":  20000,
+                      "targetNote":  "白で¥20,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "価格.com 白",
+                                         "price":  21780,
+                                         "url":  "https://search.kakaku.com/Razer%20Wolverine%20V2%20Pro/",
+                                         "note":  ""
+                                     },
+                                     {
+                                         "shop":  "Amazon 黒",
+                                         "price":  28081,
+                                         "url":  "https://www.amazon.co.jp/dp/B0BZ35CX26",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-11-27",
+                                          "p":  21780
+                                      }
+                                  ],
+                      "note":  ""
+                  },
+                  {
+                      "id":  "nacon-r5",
+                      "cat":  "want",
+                      "group":  "PS5 背面ボタン付きコントローラー",
+                      "name":  "NACON Revolution 5 Pro",
+                      "spec":  "SONYライセンス",
+                      "target":  25000,
+                      "targetNote":  "¥25,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  29900,
+                                         "url":  "https://www.amazon.co.jp/dp/B0DDPLWGWQ",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-11-27",
+                                          "p":  29900
+                                      }
+                                  ],
+                      "note":  ""
+                  },
+                  {
+                      "id":  "sc-gn01",
+                      "cat":  "want",
+                      "group":  "ネックスピーカー",
+                      "name":  "Panasonic SC-GN01",
+                      "spec":  "ゲーミング・有線",
+                      "target":  17000,
+                      "targetNote":  "¥17,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "価格.com",
+                                         "price":  19642,
+                                         "url":  "https://search.kakaku.com/SC-GN01/",
+                                         "note":  ""
+                                     },
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  21985,
+                                         "url":  "https://www.amazon.co.jp/dp/B09PTTNSNT",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-11-27",
+                                          "p":  19642
+                                      }
+                                  ],
+                      "note":  ""
+                  },
+                  {
+                      "id":  "ht-an7",
+                      "cat":  "want",
+                      "group":  "ネックスピーカー",
+                      "name":  "SONY HT-AN7",
+                      "spec":  "BRAVIA Theatre U・ワイヤレス",
+                      "target":  28000,
+                      "targetNote":  "¥28,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  30101,
+                                         "url":  "https://www.amazon.co.jp/dp/B0D1N1YZL1",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-11-27",
+                                          "p":  30101
+                                      }
+                                  ],
+                      "note":  ""
+                  },
+                  {
+                      "id":  "srs-ns7",
+                      "cat":  "want",
+                      "group":  "ネックスピーカー",
+                      "name":  "SONY SRS-NS7",
+                      "spec":  "ワイヤレス・360立体音響",
+                      "target":  28000,
+                      "targetNote":  "¥28,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  31800,
+                                         "url":  "https://www.amazon.co.jp/dp/B09J4R54WL",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-11-27",
+                                          "p":  31800
+                                      }
+                                  ],
+                      "note":  ""
+                  },
+                  {
+                      "id":  "srs-nb10",
+                      "cat":  "want",
+                      "group":  "ネックスピーカー",
+                      "name":  "SONY SRS-NB10",
+                      "spec":  "ワイヤレス・通話向け",
+                      "target":  13000,
+                      "targetNote":  "¥13,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  13000,
+                                         "url":  "https://www.amazon.co.jp/dp/B098JYML3Y",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-11-27",
+                                          "p":  13000
+                                      }
+                                  ],
+                      "note":  ""
+                  },
+                  {
+                      "id":  "sc-wn10",
+                      "cat":  "want",
+                      "group":  "ネックスピーカー",
+                      "name":  "Panasonic SC-WN10",
+                      "spec":  "ワイヤレス",
+                      "target":  13000,
+                      "targetNote":  "¥13,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  14800,
+                                         "url":  "https://www.amazon.co.jp/dp/B09DRTBXH6",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-11-27",
+                                          "p":  14800
+                                      }
+                                  ],
+                      "note":  ""
+                  },
+                  {
+                      "id":  "mini-m6",
+                      "cat":  "want",
+                      "group":  "Mac mini",
+                      "name":  "Mac mini M6 16GB/256GB",
+                      "spec":  "現行モデル・新品／未使用品",
+                      "target":  125000,
+                      "targetNote":  "¥125,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon 新品",
+                                         "price":  133800,
+                                         "url":  "https://www.amazon.co.jp/dp/B0HGH1RV1L",
+                                         "note":  "BF 参考¥149,800"
+                                     },
+                                     {
+                                         "shop":  "イオシス 未使用品",
+                                         "price":  144800,
+                                         "url":  "https://iosys.co.jp/items?q=Mac+mini+M6",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "links":  [
+                                    {
+                                        "label":  "Apple整備済製品（Mac mini）",
+                                        "url":  "https://www.apple.com/jp/shop/refurbished/mac/mac-mini"
+                                    }
+                                ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-11-28",
+                                          "p":  133800
+                                      }
+                                  ],
+                      "note":  "今は新品の方が未使用品より安い"
+                  },
+                  {
+                      "id":  "mini-m4",
+                      "cat":  "want",
+                      "group":  "Mac mini",
+                      "name":  "Mac mini M4 16GB/256GB",
+                      "spec":  "1つ前の世代・中古（安さ重視）",
+                      "target":  110000,
+                      "targetNote":  "Aランク以上で¥110,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "イオシス Aランク",
+                                         "price":  124800,
+                                         "url":  "https://iosys.co.jp/items?q=Mac+mini+M4",
+                                         "note":  ""
+                                     },
+                                     {
+                                         "shop":  "イオシス 未使用品",
+                                         "price":  134800,
+                                         "url":  "https://iosys.co.jp/items?q=Mac+mini+M4",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "links":  [
+                                    {
+                                        "label":  "じゃんぱら",
+                                        "url":  "https://www.janpara.co.jp/sale/search/result/?KEYWORDS=Mac+mini+M4"
+                                    }
+                                ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-11-28",
+                                          "p":  124800
+                                      }
+                                  ],
+                      "note":  "目安はAランク以上の値段で判定。使用感ありのBランクなら¥119,800から"
+                  },
+                  {
+                      "id":  "t248r",
+                      "cat":  "want",
+                      "group":  "PS5対応ハンコン",
+                      "name":  "Thrustmaster T248R",
+                      "spec":  "2025/9発売・T248後継",
+                      "target":  28000,
+                      "targetNote":  "¥28,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  31000,
+                                         "url":  "https://www.amazon.co.jp/dp/B0FPQKS5J9",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-11-27",
+                                          "p":  31000
+                                      }
+                                  ],
+                      "note":  ""
+                  },
+                  {
+                      "id":  "g29",
+                      "cat":  "want",
+                      "group":  "PS5対応ハンコン",
+                      "name":  "Logicool G29（Amazon限定）",
+                      "spec":  "LPRC-15000d",
+                      "target":  28000,
+                      "targetNote":  "¥28,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  32800,
+                                         "url":  "https://www.amazon.co.jp/dp/B07B9HR5CR",
+                                         "note":  "BF 過去¥50,500"
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-11-27",
+                                          "p":  32800
+                                      }
+                                  ],
+                      "note":  ""
+                  },
+                  {
+                      "id":  "g923",
+                      "cat":  "want",
+                      "group":  "PS5対応ハンコン",
+                      "name":  "Logicool G923（PS版）",
+                      "spec":  "TRUEFORCE",
+                      "target":  38000,
+                      "targetNote":  "¥38,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "価格.com",
+                                         "price":  42687,
+                                         "url":  "https://search.kakaku.com/G923/",
+                                         "note":  ""
+                                     },
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  43118,
+                                         "url":  "https://www.amazon.co.jp/dp/B08GFKV3SH",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-11-27",
+                                          "p":  42687
+                                      }
+                                  ],
+                      "note":  ""
+                  },
+                  {
+                      "id":  "t128",
+                      "cat":  "want",
+                      "group":  "PS5対応ハンコン",
+                      "name":  "Thrustmaster T128（入門）",
+                      "spec":  "",
+                      "target":  24000,
+                      "targetNote":  "¥24,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  28282,
+                                         "url":  "https://www.amazon.co.jp/dp/B0BNH8HXLG",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-11-27",
+                                          "p":  28282
+                                      }
+                                  ],
+                      "note":  ""
+                  },
+                  {
+                      "id":  "heat-glove-cf",
+                      "cat":  "want",
+                      "group":  "ヒーター手袋",
+                      "name":  "電熱グローブ 両面発熱（カーボンプロテクター）",
+                      "spec":  "11.1V・左右独立バッテリー・手のひら/甲切替・スマホ対応・防水・洗濯可",
+                      "target":  8500,
+                      "targetNote":  "¥8,500未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  9980,
+                                         "url":  "https://www.amazon.co.jp/dp/B0HFVRYHR5",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-11-30",
+                                          "p":  9980
+                                      }
+                                  ],
+                      "note":  "★4.4（415件）低評価6%。本命。生地はやや厚め・サイズは小さめ（普段Mなら L がジャスト）"
+                  },
+                  {
+                      "id":  "heat-glove-rcf11",
+                      "cat":  "want",
+                      "group":  "ヒーター手袋",
+                      "name":  "電熱グローブ R-CF11",
+                      "spec":  "11.1V・発熱エリア切替・PSE・袖口広め",
+                      "target":  8500,
+                      "targetNote":  "¥8,500未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  9980,
+                                         "url":  "https://www.amazon.co.jp/dp/B0HF85YWMC",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-11-30",
+                                          "p":  9980
+                                      }
+                                  ],
+                      "note":  "★4.3（174件）。腕時計の上からはめやすい。ゴワつき・バッテリー残量が見えない"
+                  },
+                  {
+                      "id":  "heat-glove-20k",
+                      "cat":  "want",
+                      "group":  "ヒーター手袋",
+                      "name":  "電熱グローブ 20000mAhバッテリー付き",
+                      "spec":  "大容量バッテリー・タッチ対応・手首ベルト",
+                      "target":  6000,
+                      "targetNote":  "¥6,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  6909,
+                                         "url":  "https://www.amazon.co.jp/dp/B0HCCC44T1",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-11-30",
+                                          "p":  6909
+                                      }
+                                  ],
+                      "note":  "★4.3（379件）だが★1が8%。サイズ・操作性・生地の質は賛否あり。安さ重視"
+                  }
+              ]
 }
