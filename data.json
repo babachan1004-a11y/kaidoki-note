@@ -956,30 +956,6 @@
                       "note":  "★4.6（1,279件）★1+2 5%。BF -20%。編集は慣れが必要・データが重い"
                   },
                   {
-                      "id":  "mic-mini2",
-                      "cat":  "want",
-                      "group":  "車載動画 マイク・固定具",
-                      "name":  "DJI Mic Mini 2（2TX+受信機+充電ケース）",
-                      "spec":  "DJIカメラは受信機なしで直結・48時間",
-                      "target":  13000,
-                      "targetNote":  "¥13,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  14520,
-                                         "url":  "https://www.amazon.co.jp/dp/B0G39C97WQ",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-12-01",
-                                          "p":  14520
-                                      }
-                                  ],
-                      "note":  "★4.5（999件）★1+2 6%。クリップが外れやすいという声"
-                  },
-                  {
                       "id":  "mount-neewer3",
                       "cat":  "want",
                       "group":  "車載動画 マイク・固定具",
@@ -1050,6 +1026,126 @@
                                       }
                                   ],
                       "note":  "★4.2（440件）。頑丈・高め・ネジ締めが面倒"
+                  },
+                  {
+                      "id":  "mic3-tx",
+                      "cat":  "want",
+                      "group":  "車載動画 マイク・固定具",
+                      "name":  "DJI Mic 3 トランスミッター（単体）",
+                      "spec":  "排気音用本命。32bitフロート内部録音で音割れしない・Action 5 Pro/6 に受信機なしで直結",
+                      "target":  13000,
+                      "targetNote":  "¥13,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  14300,
+                                         "url":  "https://www.amazon.co.jp/dp/B0F99D67FQ",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-12-01",
+                                          "p":  14300
+                                      }
+                                  ],
+                      "note":  "★4.5（559件）。マフラー付近に固定して内部録音、カメラ側にも同時に入る。ノイズキャンセルはOFFで録る"
+                  },
+                  {
+                      "id":  "mic3-set",
+                      "cat":  "want",
+                      "group":  "車載動画 マイク・固定具",
+                      "name":  "DJI Mic 3（2TX+RX+充電ケース）",
+                      "spec":  "排気音＋車内の声を同時に",
+                      "target":  38000,
+                      "targetNote":  "¥38,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  43890,
+                                         "url":  "https://www.amazon.co.jp/dp/B0F995J8FR",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-12-01",
+                                          "p":  43890
+                                      }
+                                  ],
+                      "note":  "★4.6（1,853件）★1+2 7%。BF -16%"
+                  },
+                  {
+                      "id":  "rode-go3",
+                      "cat":  "want",
+                      "group":  "車載動画 マイク・固定具",
+                      "name":  "RODE Wireless GO（第3世代）",
+                      "spec":  "32bit float オンボード録音・DJI以外のカメラでも使える",
+                      "target":  28000,
+                      "targetNote":  "¥28,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  31956,
+                                         "url":  "https://www.amazon.co.jp/dp/B0DN1PGH94",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-12-01",
+                                          "p":  31956
+                                      }
+                                  ],
+                      "note":  "★4.5（555件）。BF -21%"
+                  },
+                  {
+                      "id":  "zoom-h1e",
+                      "cat":  "want",
+                      "group":  "車載動画 マイク・固定具",
+                      "name":  "ZOOM H1essential",
+                      "spec":  "32bitフロートのハンディレコーダー（ステレオ）",
+                      "target":  11500,
+                      "targetNote":  "¥11,500未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  13000,
+                                         "url":  "https://www.amazon.co.jp/dp/B0CSL4PXDV",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-12-01",
+                                          "p":  13000
+                                      }
+                                  ],
+                      "note":  "★4.1（1,522件）。音割れしない。電池の減りが早い。カメラとは別録りで後で合わせる"
+                  },
+                  {
+                      "id":  "mic3-windmuff",
+                      "cat":  "want",
+                      "group":  "車載動画 マイク・固定具",
+                      "name":  "DJI Mic 3用 ファー風防（デッドキャット）2個",
+                      "spec":  "走行風のゴォーを減らす",
+                      "target":  3500,
+                      "targetNote":  "¥3,500未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  3950,
+                                         "url":  "https://www.amazon.co.jp/dp/B0G28QBC5C",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-12-01",
+                                          "p":  3950
+                                      }
+                                  ],
+                      "note":  "★4.1（17件）。純正スポンジより屋外で効く。レビュー少なめ"
                   }
               ]
 }
