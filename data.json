@@ -858,6 +858,198 @@
                                       }
                                   ],
                       "note":  "★4.2（740件）★1+2 8%。スクロールリングに個体差あり"
+                  },
+                  {
+                      "id":  "cam-action6",
+                      "cat":  "want",
+                      "group":  "車載動画 カメラ",
+                      "name":  "DJI Osmo Action 6 エッセンシャルコンボ",
+                      "spec":  "最新・車載撮影の画質評価が高い・DJI Mic直結",
+                      "target":  55000,
+                      "targetNote":  "¥55,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  59730,
+                                         "url":  "https://www.amazon.co.jp/dp/B0FNMP8LZX",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-12-01",
+                                          "p":  59730
+                                      }
+                                  ],
+                      "note":  "★4.4（904件）★1が8%。動作・価格は賛否"
+                  },
+                  {
+                      "id":  "cam-action5pro",
+                      "cat":  "want",
+                      "group":  "車載動画 カメラ",
+                      "name":  "DJI Osmo Action 5 Pro Essentialコンボ",
+                      "spec":  "1つ前・操作が簡単・夜も強い・DJI Mic直結",
+                      "target":  45000,
+                      "targetNote":  "¥45,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  49170,
+                                         "url":  "https://www.amazon.co.jp/dp/B0DS2DF5S5",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-12-01",
+                                          "p":  49170
+                                      }
+                                  ],
+                      "note":  "★4.5（2,039件）★1+2 8%。コスパ本命。バッテリー持ちは賛否"
+                  },
+                  {
+                      "id":  "cam-acepro2",
+                      "cat":  "want",
+                      "group":  "車載動画 カメラ",
+                      "name":  "Insta360 Ace Pro 2",
+                      "spec":  "8K・夜間に強い・デュアルバッテリー",
+                      "target":  48000,
+                      "targetNote":  "¥48,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  51900,
+                                         "url":  "https://www.amazon.co.jp/dp/B0DJW2QF43",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-12-01",
+                                          "p":  51900
+                                      }
+                                  ],
+                      "note":  "★4.6（666件）★1+2 6%。BF -15%。マイクはInsta360 Mic Air 等"
+                  },
+                  {
+                      "id":  "cam-x5",
+                      "cat":  "want",
+                      "group":  "車載動画 カメラ",
+                      "name":  "Insta360 X5 エッセンシャルキット",
+                      "spec":  "360度・1台で車内と前方を同時に撮って後から画角を決める",
+                      "target":  75000,
+                      "targetNote":  "¥75,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  81400,
+                                         "url":  "https://www.amazon.co.jp/dp/B0DZCC9383",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-12-01",
+                                          "p":  81400
+                                      }
+                                  ],
+                      "note":  "★4.6（1,279件）★1+2 5%。BF -20%。編集は慣れが必要・データが重い"
+                  },
+                  {
+                      "id":  "mic-mini2",
+                      "cat":  "want",
+                      "group":  "車載動画 マイク・固定具",
+                      "name":  "DJI Mic Mini 2（2TX+受信機+充電ケース）",
+                      "spec":  "DJIカメラは受信機なしで直結・48時間",
+                      "target":  13000,
+                      "targetNote":  "¥13,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  14520,
+                                         "url":  "https://www.amazon.co.jp/dp/B0G39C97WQ",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-12-01",
+                                          "p":  14520
+                                      }
+                                  ],
+                      "note":  "★4.5（999件）★1+2 6%。クリップが外れやすいという声"
+                  },
+                  {
+                      "id":  "mount-neewer3",
+                      "cat":  "want",
+                      "group":  "車載動画 マイク・固定具",
+                      "name":  "NEEWER 吸盤カメラマウント 3インチ",
+                      "spec":  "窓・ボディ用の吸盤",
+                      "target":  2500,
+                      "targetNote":  "¥2,500未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  2913,
+                                         "url":  "https://www.amazon.co.jp/dp/B0D8TFCMYS",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-12-01",
+                                          "p":  2913
+                                      }
+                                  ],
+                      "note":  "★4.4（769件）。固定力は好評。フロントガラスの運転視界には付けない"
+                  },
+                  {
+                      "id":  "mount-ulanzi-r094",
+                      "cat":  "want",
+                      "group":  "車載動画 マイク・固定具",
+                      "name":  "Ulanzi R094 スーパークランプ",
+                      "spec":  "ヘッドレストの棒・アシストグリップ等に挟む",
+                      "target":  1500,
+                      "targetNote":  "¥1,500未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  1727,
+                                         "url":  "https://www.amazon.co.jp/dp/B08LCZ2X7M",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-12-01",
+                                          "p":  1727
+                                      }
+                                  ],
+                      "note":  "★4.3（1,267件）。強く締めないとずれる"
+                  },
+                  {
+                      "id":  "mount-tackform",
+                      "cat":  "want",
+                      "group":  "車載動画 マイク・固定具",
+                      "name":  "Tackform ヘッドレストマウント",
+                      "spec":  "運転席後ろから肩越しPOV（ハンドル・シフト操作）",
+                      "target":  9000,
+                      "targetNote":  "¥9,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  10680,
+                                         "url":  "https://www.amazon.co.jp/dp/B00XIB6SK4",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-12-01",
+                                          "p":  10680
+                                      }
+                                  ],
+                      "note":  "★4.2（440件）。頑丈・高め・ネジ締めが面倒"
                   }
               ]
 }
