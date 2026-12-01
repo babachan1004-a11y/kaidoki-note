@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-01",
+    "updated":  "2026-12-02",
     "sales":  [
                   {
                       "name":  "Amazon ブラックフライデー 先行セール",
@@ -1146,6 +1146,126 @@
                                       }
                                   ],
                       "note":  "★4.1（17件）。純正スポンジより屋外で効く。レビュー少なめ"
+                  },
+                  {
+                      "id":  "glass-kiirobin",
+                      "cat":  "want",
+                      "group":  "MAZDA3 ガラス撥水・露対策",
+                      "name":  "プロスタッフ キイロビン ゴールド 200g",
+                      "spec":  "油膜取り。撥水の前に1回",
+                      "target":  950,
+                      "targetNote":  "¥950未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  1082,
+                                         "url":  "https://www.amazon.co.jp/dp/B00T47QWX4",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-12-02",
+                                          "p":  1082
+                                      }
+                                  ],
+                      "note":  "★4.2（15,104件）、★1は3%"
+                  },
+                  {
+                      "id":  "glass-chogaraco",
+                      "cat":  "want",
+                      "group":  "MAZDA3 ガラス撥水・露対策",
+                      "name":  "ソフト99 超ガラコ 70ml",
+                      "spec":  "全ガラス外側の撥水。約1年持続（メーカー表記）",
+                      "target":  1450,
+                      "targetNote":  "¥1,450未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  1673,
+                                         "url":  "https://www.amazon.co.jp/dp/B000WAMI76",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-12-02",
+                                          "p":  1673
+                                      }
+                                  ],
+                      "note":  "★4.2（20,822件・ガラコシリーズ合算）"
+                  },
+                  {
+                      "id":  "glass-mirrorzero",
+                      "cat":  "want",
+                      "group":  "MAZDA3 ガラス撥水・露対策",
+                      "name":  "ソフト99 ガラコ ミラーコートZERO 40ml",
+                      "spec":  "ドアミラー撥水。スプレー式、約10枚分",
+                      "target":  1000,
+                      "targetNote":  "¥1,000未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  1166,
+                                         "url":  "https://www.amazon.co.jp/dp/B0HRF3D7W3",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-12-02",
+                                          "p":  1166
+                                      }
+                                  ],
+                      "note":  ""
+                  },
+                  {
+                      "id":  "glass-fukupika",
+                      "cat":  "want",
+                      "group":  "MAZDA3 ガラス撥水・露対策",
+                      "name":  "ソフト99 窓フクピカジェル くもり止め 80ml",
+                      "spec":  "内窓くもり止め（任意）",
+                      "target":  550,
+                      "targetNote":  "¥550未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  656,
+                                         "url":  "https://www.amazon.co.jp/dp/B07NJSLVKB",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-12-02",
+                                          "p":  656
+                                      }
+                                  ],
+                      "note":  "★3.6（278件）、★1が10%"
+                  },
+                  {
+                      "id":  "wiper-nwb-graphite",
+                      "cat":  "want",
+                      "group":  "MAZDA3 ガラス撥水・露対策",
+                      "name":  "NWB グラファイト替えゴム MF65GN/MF43GN 左右",
+                      "spec":  "650/425mm、MAZDA3 BPFJ3R 2019.5〜適合と記載",
+                      "target":  1700,
+                      "targetNote":  "¥1,700未満",
+                      "offers":  [
+                                     {
+                                         "shop":  "Amazon",
+                                         "price":  1979,
+                                         "url":  "https://www.amazon.co.jp/dp/B0FG77Y5PY",
+                                         "note":  ""
+                                     }
+                                 ],
+                      "history":  [
+                                      {
+                                          "d":  "2026-12-02",
+                                          "p":  1979
+                                      }
+                                  ],
+                      "note":  "撥水後にビビったら。撥水コート付きではなくグラファイトを選ぶ（超ガラコに被膜を重ねない）。★5.0（4件）"
                   }
               ]
 }
