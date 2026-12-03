@@ -1,1319 +1,1544 @@
 {
-    "updated":  "2026-12-02",
-    "sales":  [
-                  {
-                      "name":  "Amazon ブラックフライデー 先行セール",
-                      "start":  "2026-11-27",
-                      "end":  "2026-11-29",
-                      "url":  "https://www.amazon.co.jp/blackfriday",
-                      "note":  "11/30から本番"
-                  },
-                  {
-                      "name":  "Amazon ブラックフライデー 本番",
-                      "start":  "2026-11-30",
-                      "end":  "2026-12-07",
-                      "url":  "https://www.amazon.co.jp/blackfriday",
-                      "note":  "合計1万円以上でポイント還元（要エントリー）"
-                  },
-                  {
-                      "name":  "Yahoo!ショッピング ブラックフライデー",
-                      "start":  "2026-11-22",
-                      "end":  "2026-11-30",
-                      "url":  "https://shopping.yahoo.co.jp/",
-                      "note":  "11/30 01:59まで"
-                  },
-                  {
-                      "name":  "首里石鹸 冬の保湿応援キャンペーン",
-                      "start":  "2026-11-07",
-                      "end":  "2026-11-30",
-                      "url":  "https://suisavon.jp/Page/news_20261107_winter_moisturizing.aspx",
-                      "note":  "会員1回最大¥500引き。洗顔・化粧水は対象外"
-                  },
-                  {
-                      "name":  "首里石鹸 11月マンスリー 素肌潤いセット",
-                      "start":  "2026-11-01",
-                      "end":  "2026-11-30",
-                      "url":  "https://suisavon.jp/Page/news_20261101_monthly.aspx",
-                      "note":  "洗顔＋化粧水＋クリームのセット。送料無料ライン超え"
-                  },
-                  {
-                      "name":  "楽天スーパーSALE",
-                      "start":  "2026-12-04",
-                      "end":  "2026-12-11",
-                      "url":  "https://event.rakuten.co.jp/campaign/supersale/",
-                      "note":  "12/4 20:00〜12/11 01:59。エントリー必須。楽天モバイル先行 12/3 20:00〜"
-                  }
-              ],
-    "items":  [
-                  {
-                      "id":  "shuri-wash",
-                      "cat":  "daily",
-                      "group":  "首里石鹸",
-                      "name":  "ホワイトマリンクレイ 洗顔石鹸 チューブ200g",
-                      "spec":  "海風 / 月下美人の香り",
-                      "target":  null,
-                      "targetNote":  "単品割引・ポイント増・BUY3 GET1・送料無料になるセットのとき",
-                      "offers":  [
-                                     {
-                                         "shop":  "首里石鹸 公式",
-                                         "price":  3542,
-                                         "url":  "https://suisavon.jp/",
-                                         "note":  "¥8,800未満は送料¥880"
-                                     }
-                                 ],
-                      "last":  {
-                                   "date":  "2026-10-06",
-                                   "price":  3542,
-                                   "shop":  "首里石鹸 公式"
-                               },
-                      "next":  "2027年2〜4月ごろ",
-                      "note":  "値引きはほぼない。狙い目は毎年10/1〜4の創業祭ポイント5倍（誕生月500ptと重なる）とBUY3 GET1。",
-                      "links":  [
-                                    {
-                                        "label":  "お知らせ一覧",
-                                        "url":  "https://suisavon.jp/Form/NewsList.aspx"
-                                    }
-                                ],
-                      "history":  [
-
-                                  ]
-                  },
-                  {
-                      "id":  "shuri-lotion",
-                      "cat":  "daily",
-                      "group":  "首里石鹸",
-                      "name":  "淡雫スキンケアローション Moist / 泡盛酒かす＆淡雫",
-                      "spec":  "化粧水",
-                      "target":  null,
-                      "targetNote":  "単品割引・ポイント増・送料無料になるセットのとき",
-                      "offers":  [
-                                     {
-                                         "shop":  "首里石鹸 公式",
-                                         "price":  3300,
-                                         "url":  "https://suisavon.jp/Form/Product/ProductList.aspx?cat=100015",
-                                         "note":  "会員限定価格"
-                                     }
-                                 ],
-                      "last":  {
-                                   "date":  "2026-10-06",
-                                   "price":  3278,
-                                   "shop":  "首里石鹸 公式"
-                               },
-                      "next":  "2027年2月ごろ",
-                      "note":  "約4か月ごとに購入。洗顔とまとめて¥8,800を超えると送料無料。",
-                      "links":  [
-
-                                ],
-                      "history":  [
-
-                                  ]
-                  },
-                  {
-                      "id":  "nivea-foam",
-                      "cat":  "daily",
-                      "group":  "シェービング",
-                      "name":  "ニベアメン リッチシェービングフォーム 245g×3個",
-                      "spec":  "お気に入り",
-                      "target":  1280,
-                      "targetNote":  "1本あたり¥427未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  1713,
-                                         "url":  "https://www.amazon.co.jp/dp/B0DK1ZK3F8",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "last":  {
-                                   "date":  "2026-04-05",
-                                   "price":  1423,
-                                   "shop":  "Amazon"
-                               },
-                      "next":  "2026年末〜2027年初め",
-                      "note":  "",
-                      "links":  [
-
-                                ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-04-05",
-                                          "p":  1423
-                                      },
-                                      {
-                                          "d":  "2026-11-27",
-                                          "p":  1713
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "labs-blade",
-                      "cat":  "daily",
-                      "group":  "シェービング",
-                      "name":  "ジレットラボ 角質除去バー搭載 替刃",
-                      "spec":  "ラボ専用のみ（プログライド等は不可の可能性）",
-                      "target":  500,
-                      "unit":  "個",
-                      "targetNote":  "1個あたり¥500未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon 12個",
-                                         "price":  6200,
-                                         "qty":  12,
-                                         "url":  "https://www.amazon.co.jp/dp/B0DBLJJ8FW",
-                                         "note":  ""
-                                     },
-                                     {
-                                         "shop":  "Amazon 6個",
-                                         "price":  4534,
-                                         "qty":  6,
-                                         "url":  "https://www.amazon.co.jp/dp/B0BVT7CKTD",
-                                         "note":  ""
-                                     },
-                                     {
-                                         "shop":  "価格.com 4個",
-                                         "price":  2920,
-                                         "qty":  4,
-                                         "url":  "https://search.kakaku.com/%E3%82%B8%E3%83%AC%E3%83%83%E3%83%88%E3%83%A9%E3%83%9C%20%E6%9B%BF%E5%88%83/",
-                                         "note":  "楽天"
-                                     }
-                                 ],
-                      "last":  null,
-                      "next":  "替刃は未購入。本体付属の1個だけなので早めに",
-                      "note":  "本体は2025/10に楽天24で購入。",
-                      "links":  [
-
-                                ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-11-27",
-                                          "p":  517
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "silcot",
-                      "cat":  "daily",
-                      "group":  "ウェットティッシュ",
-                      "name":  "シルコット ノンアルコール除菌 詰替 43枚×8個",
-                      "spec":  "344枚。大容量（4セット・ケース）は対象外",
-                      "target":  1000,
-                      "targetNote":  "8個入1セットで¥1,000未満（クーポン後OK）",
-                      "offers":  [
-                                     {
-                                         "shop":  "楽天24",
-                                         "price":  1126,
-                                         "url":  "https://search.rakuten.co.jp/search/mall/%E3%82%B7%E3%83%AB%E3%82%B3%E3%83%83%E3%83%88+%E9%99%A4%E8%8F%8C+%E3%83%8E%E3%83%B3%E3%82%A2%E3%83%AB%E3%82%B3%E3%83%BC%E3%83%AB+%E8%A9%B0%E6%9B%BF/",
-                                         "note":  "クーポン後"
-                                     },
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  1003,
-                                         "url":  "https://www.amazon.co.jp/dp/B0CJQNTT8Q",
-                                         "note":  "¥1,180 − 15%クーポン"
-                                     }
-                                 ],
-                      "last":  null,
-                      "next":  "",
-                      "note":  "過去はピュアウォーター（除菌ではない）を購入。",
-                      "links":  [
-
-                                ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-11-24",
-                                          "p":  1126
-                                      },
-                                      {
-                                          "d":  "2026-12-01",
-                                          "p":  1003
-                                      }
-                                  ]
-                  },
-                  {
-                      "id":  "raiju-v3",
-                      "cat":  "want",
-                      "group":  "PS5 背面ボタン付きコントローラー",
-                      "name":  "Razer Raiju V3 Pro",
-                      "spec":  "PS5公式ライセンス・背面4＋2・TMRスティック・無線36時間",
-                      "target":  25000,
-                      "targetNote":  "¥25,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon 黒",
-                                         "price":  26280,
-                                         "url":  "https://www.amazon.co.jp/dp/B0FW7NZ1K2",
-                                         "note":  "BF先行 定価¥32,980"
-                                     },
-                                     {
-                                         "shop":  "Amazon 白",
-                                         "price":  26280,
-                                         "url":  "https://www.amazon.co.jp/dp/B0FW76GPDD",
-                                         "note":  "BF先行"
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-11-27",
-                                          "p":  26280
-                                      }
-                                  ],
-                      "note":  ""
-                  },
-                  {
-                      "id":  "victrix-bfg",
-                      "cat":  "want",
-                      "group":  "PS5 背面ボタン付きコントローラー",
-                      "name":  "Victrix Pro BFG（PS5）",
-                      "spec":  "SONY公式ライセンス・モジュール交換式",
-                      "target":  19000,
-                      "targetNote":  "¥19,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  20800,
-                                         "url":  "https://www.amazon.co.jp/dp/B0B9LDPXBF",
-                                         "note":  "BF 参考¥26,928"
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-11-27",
-                                          "p":  20800
-                                      }
-                                  ],
-                      "note":  ""
-                  },
-                  {
-                      "id":  "dse",
-                      "cat":  "want",
-                      "group":  "PS5 背面ボタン付きコントローラー",
-                      "name":  "SONY DualSense Edge CFI-ZCP2J",
-                      "spec":  "純正。ハプティクス・アダプティブトリガー対応",
-                      "target":  26000,
-                      "targetNote":  "¥26,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "価格.com",
-                                         "price":  27979,
-                                         "url":  "https://search.kakaku.com/DualSense%20Edge/",
-                                         "note":  ""
-                                     },
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  27981,
-                                         "url":  "https://www.amazon.co.jp/dp/B0HFVZ4Y22",
-                                         "note":  "BF"
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-11-27",
-                                          "p":  27979
-                                      },
-                                      {
-                                          "d":  "2026-12-01",
-                                          "p":  27979
-                                      }
-                                  ],
-                      "note":  ""
-                  },
-                  {
-                      "id":  "wolverine-v2",
-                      "cat":  "want",
-                      "group":  "PS5 背面ボタン付きコントローラー",
-                      "name":  "Razer Wolverine V2 Pro",
-                      "spec":  "PS5公式ライセンス・旧世代（2023）",
-                      "target":  20000,
-                      "targetNote":  "白で¥20,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "価格.com 白",
-                                         "price":  21780,
-                                         "url":  "https://search.kakaku.com/Razer%20Wolverine%20V2%20Pro/",
-                                         "note":  ""
-                                     },
-                                     {
-                                         "shop":  "Amazon 黒",
-                                         "price":  28081,
-                                         "url":  "https://www.amazon.co.jp/dp/B0BZ35CX26",
-                                         "note":  "黒 BF"
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-11-27",
-                                          "p":  21780
-                                      },
-                                      {
-                                          "d":  "2026-12-01",
-                                          "p":  21780
-                                      }
-                                  ],
-                      "note":  ""
-                  },
-                  {
-                      "id":  "nacon-r5",
-                      "cat":  "want",
-                      "group":  "PS5 背面ボタン付きコントローラー",
-                      "name":  "NACON Revolution 5 Pro",
-                      "spec":  "SONYライセンス",
-                      "target":  25000,
-                      "targetNote":  "¥25,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  25900,
-                                         "url":  "https://www.amazon.co.jp/dp/B0DDPLWGWQ",
-                                         "note":  "¥29,900 − ¥4,000クーポン"
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-11-27",
-                                          "p":  29900
-                                      },
-                                      {
-                                          "d":  "2026-12-01",
-                                          "p":  25900
-                                      }
-                                  ],
-                      "note":  ""
-                  },
-                  {
-                      "id":  "sc-gn01",
-                      "cat":  "want",
-                      "group":  "ネックスピーカー",
-                      "name":  "Panasonic SC-GN01",
-                      "spec":  "ゲーミング・有線",
-                      "target":  17000,
-                      "targetNote":  "¥17,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "価格.com",
-                                         "price":  19642,
-                                         "url":  "https://search.kakaku.com/SC-GN01/",
-                                         "note":  ""
-                                     },
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  21985,
-                                         "url":  "https://www.amazon.co.jp/dp/B09PTTNSNT",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-11-27",
-                                          "p":  19642
-                                      }
-                                  ],
-                      "note":  ""
-                  },
-                  {
-                      "id":  "ht-an7",
-                      "cat":  "want",
-                      "group":  "ネックスピーカー",
-                      "name":  "SONY HT-AN7",
-                      "spec":  "BRAVIA Theatre U・ワイヤレス",
-                      "target":  28000,
-                      "targetNote":  "¥28,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  31509,
-                                         "url":  "https://www.amazon.co.jp/dp/B0D1N1YZL1",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-11-27",
-                                          "p":  30101
-                                      },
-                                      {
-                                          "d":  "2026-12-01",
-                                          "p":  31509
-                                      }
-                                  ],
-                      "note":  ""
-                  },
-                  {
-                      "id":  "srs-ns7",
-                      "cat":  "want",
-                      "group":  "ネックスピーカー",
-                      "name":  "SONY SRS-NS7",
-                      "spec":  "ワイヤレス・360立体音響",
-                      "target":  28000,
-                      "targetNote":  "¥28,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  24700,
-                                         "url":  "https://www.amazon.co.jp/dp/B09J4R54WL",
-                                         "note":  "BF 新品・DC-LIFE販売(Prime)"
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-11-27",
-                                          "p":  31800
-                                      },
-                                      {
-                                          "d":  "2026-12-01",
-                                          "p":  24700
-                                      }
-                                  ],
-                      "note":  ""
-                  },
-                  {
-                      "id":  "srs-nb10",
-                      "cat":  "want",
-                      "group":  "ネックスピーカー",
-                      "name":  "SONY SRS-NB10",
-                      "spec":  "ワイヤレス・通話向け",
-                      "target":  13000,
-                      "targetNote":  "¥13,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  13636,
-                                         "url":  "https://www.amazon.co.jp/dp/B098JYML3Y",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-11-27",
-                                          "p":  13000
-                                      },
-                                      {
-                                          "d":  "2026-12-01",
-                                          "p":  13636
-                                      }
-                                  ],
-                      "note":  ""
-                  },
-                  {
-                      "id":  "sc-wn10",
-                      "cat":  "want",
-                      "group":  "ネックスピーカー",
-                      "name":  "Panasonic SC-WN10",
-                      "spec":  "ワイヤレス",
-                      "target":  13000,
-                      "targetNote":  "¥13,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  14800,
-                                         "url":  "https://www.amazon.co.jp/dp/B09DRTBXH6",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-11-27",
-                                          "p":  14800
-                                      }
-                                  ],
-                      "note":  ""
-                  },
-                  {
-                      "id":  "mini-m6",
-                      "cat":  "want",
-                      "group":  "Mac mini",
-                      "name":  "Mac mini M6 16GB/256GB",
-                      "spec":  "現行モデル・新品／未使用品",
-                      "target":  125000,
-                      "targetNote":  "¥125,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon 新品",
-                                         "price":  133800,
-                                         "url":  "https://www.amazon.co.jp/dp/B0HGH1RV1L",
-                                         "note":  "BF 参考¥149,800"
-                                     },
-                                     {
-                                         "shop":  "イオシス 未使用品",
-                                         "price":  144800,
-                                         "url":  "https://iosys.co.jp/items?q=Mac+mini+M6",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "links":  [
-                                    {
-                                        "label":  "Apple整備済製品（Mac mini）",
-                                        "url":  "https://www.apple.com/jp/shop/refurbished/mac/mac-mini"
-                                    }
-                                ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-11-28",
-                                          "p":  133800
-                                      }
-                                  ],
-                      "note":  "今は新品の方が未使用品より安い"
-                  },
-                  {
-                      "id":  "mini-m4",
-                      "cat":  "want",
-                      "group":  "Mac mini",
-                      "name":  "Mac mini M4 16GB/256GB",
-                      "spec":  "1つ前の世代・中古（安さ重視）",
-                      "target":  110000,
-                      "targetNote":  "Aランク以上で¥110,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "イオシス Aランク",
-                                         "price":  124800,
-                                         "url":  "https://iosys.co.jp/items?q=Mac+mini+M4",
-                                         "note":  ""
-                                     },
-                                     {
-                                         "shop":  "イオシス 未使用品",
-                                         "price":  134800,
-                                         "url":  "https://iosys.co.jp/items?q=Mac+mini+M4",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "links":  [
-                                    {
-                                        "label":  "じゃんぱら",
-                                        "url":  "https://www.janpara.co.jp/sale/search/result/?KEYWORDS=Mac+mini+M4"
-                                    }
-                                ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-11-28",
-                                          "p":  124800
-                                      }
-                                  ],
-                      "note":  "目安はAランク以上の値段で判定。使用感ありのBランクなら¥119,800から"
-                  },
-                  {
-                      "id":  "t248r",
-                      "cat":  "want",
-                      "group":  "PS5対応ハンコン",
-                      "name":  "Thrustmaster T248R",
-                      "spec":  "2025/9発売・T248後継",
-                      "target":  28000,
-                      "targetNote":  "¥28,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  31000,
-                                         "url":  "https://www.amazon.co.jp/dp/B0FPQKS5J9",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-11-27",
-                                          "p":  31000
-                                      }
-                                  ],
-                      "note":  ""
-                  },
-                  {
-                      "id":  "g29",
-                      "cat":  "want",
-                      "group":  "PS5対応ハンコン",
-                      "name":  "Logicool G29（Amazon限定）",
-                      "spec":  "LPRC-15000d",
-                      "target":  28000,
-                      "targetNote":  "¥28,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  32800,
-                                         "url":  "https://www.amazon.co.jp/dp/B07B9HR5CR",
-                                         "note":  "BF 過去¥50,500"
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-11-27",
-                                          "p":  32800
-                                      }
-                                  ],
-                      "note":  ""
-                  },
-                  {
-                      "id":  "g923",
-                      "cat":  "want",
-                      "group":  "PS5対応ハンコン",
-                      "name":  "Logicool G923（PS版）",
-                      "spec":  "TRUEFORCE",
-                      "target":  38000,
-                      "targetNote":  "¥38,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "価格.com",
-                                         "price":  42687,
-                                         "url":  "https://search.kakaku.com/G923/",
-                                         "note":  ""
-                                     },
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  43118,
-                                         "url":  "https://www.amazon.co.jp/dp/B08GFKV3SH",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-11-27",
-                                          "p":  42687
-                                      }
-                                  ],
-                      "note":  ""
-                  },
-                  {
-                      "id":  "t128",
-                      "cat":  "want",
-                      "group":  "PS5対応ハンコン",
-                      "name":  "Thrustmaster T128（入門）",
-                      "spec":  "",
-                      "target":  24000,
-                      "targetNote":  "¥24,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  28282,
-                                         "url":  "https://www.amazon.co.jp/dp/B0BNH8HXLG",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-11-27",
-                                          "p":  28282
-                                      }
-                                  ],
-                      "note":  ""
-                  },
-                  {
-                      "id":  "heat-glove-cf",
-                      "cat":  "want",
-                      "group":  "ヒーター手袋",
-                      "name":  "電熱グローブ 両面発熱（カーボンプロテクター）",
-                      "spec":  "11.1V・左右独立バッテリー・手のひら/甲切替・スマホ対応・防水・洗濯可",
-                      "target":  8500,
-                      "targetNote":  "¥8,500未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  9980,
-                                         "url":  "https://www.amazon.co.jp/dp/B0HFVRYHR5",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-11-30",
-                                          "p":  9980
-                                      }
-                                  ],
-                      "note":  "洗濯◎：水洗い可・洗濯ネット付き（洗濯機OKと明記）。★4.4（415件）低評価6%。本命。生地はやや厚め・サイズは小さめ（普段Mなら L がジャスト）"
-                  },
-                  {
-                      "id":  "heat-glove-rcf11",
-                      "cat":  "want",
-                      "group":  "ヒーター手袋",
-                      "name":  "電熱グローブ R-CF11",
-                      "spec":  "11.1V・発熱エリア切替・PSE・袖口広め",
-                      "target":  8500,
-                      "targetNote":  "¥8,500未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  9980,
-                                         "url":  "https://www.amazon.co.jp/dp/B0HF85YWMC",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-11-30",
-                                          "p":  9980
-                                      }
-                                  ],
-                      "note":  "洗濯△：洗濯ネットは付属するが、洗い方の説明がページにない。★4.3（174件）。腕時計の上からはめやすい。ゴワつき・バッテリー残量が見えない"
-                  },
-                  {
-                      "id":  "heat-glove-20k",
-                      "cat":  "want",
-                      "group":  "ヒーター手袋",
-                      "name":  "電熱グローブ 20000mAhバッテリー付き",
-                      "spec":  "大容量バッテリー・タッチ対応・手首ベルト",
-                      "target":  6000,
-                      "targetNote":  "¥6,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  6909,
-                                         "url":  "https://www.amazon.co.jp/dp/B0HCCC44T1",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-11-30",
-                                          "p":  6909
-                                      }
-                                  ],
-                      "note":  "洗濯◎：手洗い＋洗濯機洗いOKと明記。「洗っても問題なく使えた」レビューあり。★4.3（379件）だが★1が8%。サイズ・操作性・生地の質は賛否あり。安さ重視"
-                  },
-                  {
-                      "id":  "tb-mxergo-s",
-                      "cat":  "want",
-                      "group":  "トラックボール",
-                      "name":  "ロジクール MX ERGO S（Amazon限定 MXTB2d）",
-                      "spec":  "親指・静音・USB-C充電・角度0/20°・2台切替・Mac/Win",
-                      "target":  13500,
-                      "targetNote":  "¥13,500未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  12980,
-                                         "url":  "https://www.amazon.co.jp/dp/B0D9Y1SNQT",
-                                         "note":  "BF"
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-12-01",
-                                          "p":  12980
-                                      }
-                                  ],
-                      "note":  "★4.4（1,196件）★1+2 7%。本命。BFで-26%（通常約¥17,500）。設定ソフト Logi Options+ が必要・充電ケーブルは付属しない"
-                  },
-                  {
-                      "id":  "tb-m575s",
-                      "cat":  "want",
-                      "group":  "トラックボール",
-                      "name":  "ロジクール M575S（Amazon限定 M575SPd）",
-                      "spec":  "親指・静音・単3電池・Bluetooth/Bolt",
-                      "target":  5000,
-                      "targetNote":  "¥5,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  4980,
-                                         "url":  "https://www.amazon.co.jp/dp/B0D9Y1J4NH",
-                                         "note":  "BF"
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-12-01",
-                                          "p":  4980
-                                      }
-                                  ],
-                      "note":  "★4.3（2,850件）★1+2 9%。安さ重視。BFで-29%（通常¥6,983）。標準ボールの操作感はやや物足りないという声あり・慣れが必要"
-                  },
-                  {
-                      "id":  "tb-slimblade-pro",
-                      "cat":  "want",
-                      "group":  "トラックボール",
-                      "name":  "ケンジントン SlimBlade Pro",
-                      "spec":  "人差し指・大玉・ボール回転でスクロール・充電式",
-                      "target":  10000,
-                      "targetNote":  "¥10,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  11076,
-                                         "url":  "https://www.amazon.co.jp/dp/B0C5QP55YX",
-                                         "note":  "BF"
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-12-01",
-                                          "p":  11076
-                                      }
-                                  ],
-                      "note":  "★4.2（526件）★1+2 12%。クリック音・シングルクリックの挙動に不満の声"
-                  },
-                  {
-                      "id":  "tb-expert-mouse",
-                      "cat":  "want",
-                      "group":  "トラックボール",
-                      "name":  "ケンジントン Expert Mouse ワイヤレス K72359JP",
-                      "spec":  "人差し指・55mm大玉・スクロールリング",
-                      "target":  9500,
-                      "targetNote":  "¥9,500未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  10913,
-                                         "url":  "https://www.amazon.co.jp/dp/B01BXS17N6",
-                                         "note":  "BF"
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-12-01",
-                                          "p":  10913
-                                      }
-                                  ],
-                      "note":  "★4.2（740件）★1+2 8%。スクロールリングに個体差あり"
-                  },
-                  {
-                      "id":  "cam-action6",
-                      "cat":  "want",
-                      "group":  "車載動画 カメラ",
-                      "name":  "DJI Osmo Action 6 エッセンシャルコンボ",
-                      "spec":  "最新・車載撮影の画質評価が高い・DJI Mic直結",
-                      "target":  55000,
-                      "targetNote":  "¥55,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  59730,
-                                         "url":  "https://www.amazon.co.jp/dp/B0FNMP8LZX",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-12-01",
-                                          "p":  59730
-                                      }
-                                  ],
-                      "note":  "★4.4（904件）★1が8%。動作・価格は賛否"
-                  },
-                  {
-                      "id":  "cam-action5pro",
-                      "cat":  "want",
-                      "group":  "車載動画 カメラ",
-                      "name":  "DJI Osmo Action 5 Pro Essentialコンボ",
-                      "spec":  "1つ前・操作が簡単・夜も強い・DJI Mic直結",
-                      "target":  45000,
-                      "targetNote":  "¥45,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  49170,
-                                         "url":  "https://www.amazon.co.jp/dp/B0DS2DF5S5",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-12-01",
-                                          "p":  49170
-                                      }
-                                  ],
-                      "note":  "★4.5（2,039件）★1+2 8%。コスパ本命。バッテリー持ちは賛否"
-                  },
-                  {
-                      "id":  "cam-acepro2",
-                      "cat":  "want",
-                      "group":  "車載動画 カメラ",
-                      "name":  "Insta360 Ace Pro 2",
-                      "spec":  "8K・夜間に強い・デュアルバッテリー",
-                      "target":  48000,
-                      "targetNote":  "¥48,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  51900,
-                                         "url":  "https://www.amazon.co.jp/dp/B0DJW2QF43",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-12-01",
-                                          "p":  51900
-                                      }
-                                  ],
-                      "note":  "★4.6（666件）★1+2 6%。BF -15%。マイクはInsta360 Mic Air 等"
-                  },
-                  {
-                      "id":  "cam-x5",
-                      "cat":  "want",
-                      "group":  "車載動画 カメラ",
-                      "name":  "Insta360 X5 エッセンシャルキット",
-                      "spec":  "360度・1台で車内と前方を同時に撮って後から画角を決める",
-                      "target":  75000,
-                      "targetNote":  "¥75,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  81400,
-                                         "url":  "https://www.amazon.co.jp/dp/B0DZCC9383",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-12-01",
-                                          "p":  81400
-                                      }
-                                  ],
-                      "note":  "★4.6（1,279件）★1+2 5%。BF -20%。編集は慣れが必要・データが重い"
-                  },
-                  {
-                      "id":  "mount-neewer3",
-                      "cat":  "want",
-                      "group":  "車載動画 マイク・固定具",
-                      "name":  "NEEWER 吸盤カメラマウント 3インチ",
-                      "spec":  "窓・ボディ用の吸盤",
-                      "target":  2500,
-                      "targetNote":  "¥2,500未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  2913,
-                                         "url":  "https://www.amazon.co.jp/dp/B0D8TFCMYS",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-12-01",
-                                          "p":  2913
-                                      }
-                                  ],
-                      "note":  "★4.4（769件）。固定力は好評。フロントガラスの運転視界には付けない"
-                  },
-                  {
-                      "id":  "mount-ulanzi-r094",
-                      "cat":  "want",
-                      "group":  "車載動画 マイク・固定具",
-                      "name":  "Ulanzi R094 スーパークランプ",
-                      "spec":  "ヘッドレストの棒・アシストグリップ等に挟む",
-                      "target":  1500,
-                      "targetNote":  "¥1,500未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  1727,
-                                         "url":  "https://www.amazon.co.jp/dp/B08LCZ2X7M",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-12-01",
-                                          "p":  1727
-                                      }
-                                  ],
-                      "note":  "★4.3（1,267件）。強く締めないとずれる"
-                  },
-                  {
-                      "id":  "mount-tackform",
-                      "cat":  "want",
-                      "group":  "車載動画 マイク・固定具",
-                      "name":  "Tackform ヘッドレストマウント",
-                      "spec":  "運転席後ろから肩越しPOV（ハンドル・シフト操作）",
-                      "target":  9000,
-                      "targetNote":  "¥9,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  10680,
-                                         "url":  "https://www.amazon.co.jp/dp/B00XIB6SK4",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-12-01",
-                                          "p":  10680
-                                      }
-                                  ],
-                      "note":  "★4.2（440件）。頑丈・高め・ネジ締めが面倒"
-                  },
-                  {
-                      "id":  "mic3-tx",
-                      "cat":  "want",
-                      "group":  "車載動画 マイク・固定具",
-                      "name":  "DJI Mic 3 トランスミッター（単体）",
-                      "spec":  "排気音用本命。32bitフロート内部録音で音割れしない・Action 5 Pro/6 に受信機なしで直結",
-                      "target":  13000,
-                      "targetNote":  "¥13,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  14300,
-                                         "url":  "https://www.amazon.co.jp/dp/B0F99D67FQ",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-12-01",
-                                          "p":  14300
-                                      }
-                                  ],
-                      "note":  "★4.5（559件）。マフラー付近に固定して内部録音、カメラ側にも同時に入る。ノイズキャンセルはOFFで録る"
-                  },
-                  {
-                      "id":  "mic3-set",
-                      "cat":  "want",
-                      "group":  "車載動画 マイク・固定具",
-                      "name":  "DJI Mic 3（2TX+RX+充電ケース）",
-                      "spec":  "排気音＋車内の声を同時に",
-                      "target":  38000,
-                      "targetNote":  "¥38,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  43890,
-                                         "url":  "https://www.amazon.co.jp/dp/B0F995J8FR",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-12-01",
-                                          "p":  43890
-                                      }
-                                  ],
-                      "note":  "★4.6（1,853件）★1+2 7%。BF -16%"
-                  },
-                  {
-                      "id":  "rode-go3",
-                      "cat":  "want",
-                      "group":  "車載動画 マイク・固定具",
-                      "name":  "RODE Wireless GO（第3世代）",
-                      "spec":  "32bit float オンボード録音・DJI以外のカメラでも使える",
-                      "target":  28000,
-                      "targetNote":  "¥28,000未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  31956,
-                                         "url":  "https://www.amazon.co.jp/dp/B0DN1PGH94",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-12-01",
-                                          "p":  31956
-                                      }
-                                  ],
-                      "note":  "★4.5（555件）。BF -21%"
-                  },
-                  {
-                      "id":  "zoom-h1e",
-                      "cat":  "want",
-                      "group":  "車載動画 マイク・固定具",
-                      "name":  "ZOOM H1essential",
-                      "spec":  "32bitフロートのハンディレコーダー（ステレオ）",
-                      "target":  11500,
-                      "targetNote":  "¥11,500未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  13000,
-                                         "url":  "https://www.amazon.co.jp/dp/B0CSL4PXDV",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-12-01",
-                                          "p":  13000
-                                      }
-                                  ],
-                      "note":  "★4.1（1,522件）。音割れしない。電池の減りが早い。カメラとは別録りで後で合わせる"
-                  },
-                  {
-                      "id":  "mic3-windmuff",
-                      "cat":  "want",
-                      "group":  "車載動画 マイク・固定具",
-                      "name":  "DJI Mic 3用 ファー風防（デッドキャット）2個",
-                      "spec":  "走行風のゴォーを減らす",
-                      "target":  3500,
-                      "targetNote":  "¥3,500未満",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  3950,
-                                         "url":  "https://www.amazon.co.jp/dp/B0G28QBC5C",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-12-01",
-                                          "p":  3950
-                                      }
-                                  ],
-                      "note":  "★4.1（17件）。純正スポンジより屋外で効く。レビュー少なめ"
-                  },
-                  {
-                      "id":  "glass-kiirobin",
-                      "cat":  "want",
-                      "group":  "MAZDA3 ガラス撥水・露対策",
-                      "name":  "プロスタッフ キイロビン ゴールド 200g",
-                      "spec":  "油膜取り。撥水の前に1回",
-                      "target":  950,
-                      "targetNote":  "¥950未満（普段 ¥860前後、1月に¥750。11月から¥1,082に値上がり中）",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  1082,
-                                         "url":  "https://www.amazon.co.jp/dp/B00T47QWX4",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-12-02",
-                                          "p":  1082
-                                      }
-                                  ],
-                      "note":  "★4.2（15,104件）、★1は3%"
-                  },
-                  {
-                      "id":  "glass-chogaraco",
-                      "cat":  "want",
-                      "group":  "MAZDA3 ガラス撥水・露対策",
-                      "name":  "ソフト99 超ガラコ 70ml",
-                      "spec":  "全ガラス外側の撥水。約1年持続（メーカー表記）",
-                      "target":  1550,
-                      "targetNote":  "¥1,550未満（普段 ¥1,510前後（Keepa 1年）。今は¥1,673に値上がり中）",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  1673,
-                                         "url":  "https://www.amazon.co.jp/dp/B000WAMI76",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-12-02",
-                                          "p":  1673
-                                      }
-                                  ],
-                      "note":  "★4.2（20,822件・ガラコシリーズ合算）"
-                  },
-                  {
-                      "id":  "glass-mirrorzero",
-                      "cat":  "want",
-                      "group":  "MAZDA3 ガラス撥水・露対策",
-                      "name":  "ソフト99 ガラコ ミラーコートZERO 40ml",
-                      "spec":  "ドアミラー撥水。スプレー式、約10枚分",
-                      "target":  1000,
-                      "targetNote":  "¥1,000未満（11月発売の新商品で値動きの記録なし）",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  1166,
-                                         "url":  "https://www.amazon.co.jp/dp/B0HRF3D7W3",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-12-02",
-                                          "p":  1166
-                                      }
-                                  ],
-                      "note":  ""
-                  },
-                  {
-                      "id":  "glass-fukupika",
-                      "cat":  "want",
-                      "group":  "MAZDA3 ガラス撥水・露対策",
-                      "name":  "ソフト99 窓フクピカジェル くもり止め 80ml",
-                      "spec":  "内窓くもり止め（任意）",
-                      "target":  600,
-                      "targetNote":  "¥600未満（普段 ¥630〜656、底値 ¥590（3〜4月））",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  656,
-                                         "url":  "https://www.amazon.co.jp/dp/B07NJSLVKB",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-12-02",
-                                          "p":  656
-                                      }
-                                  ],
-                      "note":  "★3.6（278件）、★1が10%"
-                  },
-                  {
-                      "id":  "wiper-nwb-graphite",
-                      "cat":  "want",
-                      "group":  "MAZDA3 ガラス撥水・露対策",
-                      "name":  "NWB グラファイト替えゴム MF65GN/MF43GN 左右",
-                      "spec":  "650/425mm、MAZDA3 BPFJ3R 2019.5〜適合と記載",
-                      "target":  1950,
-                      "targetNote":  "¥1,950未満（9月まで ¥1,904 → 10月から ¥1,979）",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  1979,
-                                         "url":  "https://www.amazon.co.jp/dp/B0FG77Y5PY",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-12-02",
-                                          "p":  1979
-                                      }
-                                  ],
-                      "note":  "撥水後にビビったら。撥水コート付きではなくグラファイトを選ぶ（超ガラコに被膜を重ねない）。★5.0（4件）"
-                  },
-                  {
-                      "id":  "inner-exclear-cleaner",
-                      "cat":  "want",
-                      "group":  "MAZDA3 ガラス撥水・露対策",
-                      "name":  "カーメイト エクスクリア 内窓用ガラスクリーナー（クロス付）",
-                      "spec":  "内窓の手アカ・皮脂汚れを落とす。くもりの元を断つ",
-                      "target":  660,
-                      "targetNote":  "¥660未満（1年ずっと¥655で固定。いつ買っても同じ）",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  655,
-                                         "url":  "https://www.amazon.co.jp/dp/B00AIJOM5C",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-12-02",
-                                          "p":  655
-                                      }
-                                  ],
-                      "note":  "★4.0（2,337件）、★1は3%。拭きスジが出にくいと好評"
-                  },
-                  {
-                      "id":  "inner-360wiper",
-                      "cat":  "want",
-                      "group":  "MAZDA3 ガラス撥水・露対策",
-                      "name":  "カーメイト フ360ワイパー（柄付き内窓ワイパー）",
-                      "spec":  "寝たフロントガラスの奥まで届く",
-                      "target":  1300,
-                      "targetNote":  "¥1,300未満（普段 ¥1,400〜1,550。今の¥1,291は1年の最安）",
-                      "offers":  [
-                                     {
-                                         "shop":  "Amazon",
-                                         "price":  1291,
-                                         "url":  "https://www.amazon.co.jp/dp/B077V57RY7",
-                                         "note":  ""
-                                     }
-                                 ],
-                      "history":  [
-                                      {
-                                          "d":  "2026-12-02",
-                                          "p":  1291
-                                      }
-                                  ],
-                      "note":  "★3.8（2,853件）、★1は4%。弱点はクロスがズレやすいこと"
-                  }
-              ]
+  "updated": "2026-12-04",
+  "sales": [
+    {
+      "name": "Amazon ブラックフライデー 先行セール",
+      "start": "2026-11-27",
+      "end": "2026-11-29",
+      "url": "https://www.amazon.co.jp/blackfriday",
+      "note": "11/30から本番"
+    },
+    {
+      "name": "Amazon ブラックフライデー 本番",
+      "start": "2026-11-30",
+      "end": "2026-12-07",
+      "url": "https://www.amazon.co.jp/blackfriday",
+      "note": "合計1万円以上でポイント還元（要エントリー）"
+    },
+    {
+      "name": "Yahoo!ショッピング ブラックフライデー",
+      "start": "2026-11-22",
+      "end": "2026-11-30",
+      "url": "https://shopping.yahoo.co.jp/",
+      "note": "11/30 01:59まで"
+    },
+    {
+      "name": "首里石鹸 冬の保湿応援キャンペーン",
+      "start": "2026-11-07",
+      "end": "2026-11-30",
+      "url": "https://suisavon.jp/Page/news_20261107_winter_moisturizing.aspx",
+      "note": "会員1回最大¥500引き。洗顔・化粧水は対象外"
+    },
+    {
+      "name": "首里石鹸 11月マンスリー 素肌潤いセット",
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "url": "https://suisavon.jp/Page/news_20261101_monthly.aspx",
+      "note": "洗顔＋化粧水＋クリームのセット。送料無料ライン超え"
+    },
+    {
+      "name": "楽天スーパーSALE",
+      "start": "2026-12-04",
+      "end": "2026-12-11",
+      "url": "https://event.rakuten.co.jp/campaign/supersale/",
+      "note": "12/4 20:00〜12/11 01:59。エントリー必須（買いまわり最大10倍）。楽天モバイル先行 12/3 20:00〜"
+    },
+    {
+      "name": "首里石鹸 ホリデーコフレ2026（選べる3〜16点セット）",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "url": "https://suisavon.jp/Page/news20261201_holidaycoffret.aspx",
+      "note": "洗顔200g・淡雫ローションも選べる。4点¥11,220で送料無料。7点以上は1点¥2,640"
+    },
+    {
+      "name": "首里石鹸 9,900円以上でカレンダープレゼント",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "url": "https://suisavon.jp/Page/news20261201_present_campaign.aspx",
+      "note": "数量限定・なくなり次第終了"
+    }
+  ],
+  "items": [
+    {
+      "id": "shuri-wash",
+      "cat": "daily",
+      "group": "首里石鹸",
+      "name": "ホワイトマリンクレイ 洗顔石鹸 チューブ200g",
+      "spec": "海風 / 月下美人の香り",
+      "target": null,
+      "targetNote": "単品割引・ポイント増・BUY3 GET1・送料無料になるセットのとき",
+      "offers": [
+        {
+          "shop": "首里石鹸 公式 単品",
+          "price": 3542,
+          "url": "https://suisavon.jp/",
+          "note": "¥8,800未満は送料¥880"
+        },
+        {
+          "shop": "ホリデーコフレ 選べる4点セット",
+          "price": 11220,
+          "url": "https://suisavon.jp/Form/Product/ProductDetail.aspx?pid=OT-ST0081-01",
+          "note": "1点¥2,805・送料無料・洗顔200g/淡雫ローション選択可・〜12/31",
+          "qty": 4
+        }
+      ],
+      "last": {
+        "date": "2026-10-06",
+        "price": 3542,
+        "shop": "首里石鹸 公式"
+      },
+      "next": "2027年2〜4月ごろ",
+      "note": "値引きはほぼない。狙い目は毎年10/1〜4の創業祭ポイント5倍（誕生月500ptと重なる）とBUY3 GET1。",
+      "links": [
+        {
+          "label": "お知らせ一覧",
+          "url": "https://suisavon.jp/Form/NewsList.aspx"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-04",
+          "p": 2805
+        }
+      ]
+    },
+    {
+      "id": "shuri-lotion",
+      "cat": "daily",
+      "group": "首里石鹸",
+      "name": "淡雫スキンケアローション Moist / 泡盛酒かす＆淡雫",
+      "spec": "化粧水",
+      "target": null,
+      "targetNote": "単品割引・ポイント増・送料無料になるセットのとき",
+      "offers": [
+        {
+          "shop": "ホリデーコフレ 選べる4点セット",
+          "price": 11220,
+          "url": "https://suisavon.jp/Form/Product/ProductDetail.aspx?pid=OT-ST0081-01",
+          "note": "1点¥2,805・送料無料・〜12/31",
+          "qty": 4
+        },
+        {
+          "shop": "首里石鹸 公式 単品",
+          "price": 2750,
+          "url": "https://suisavon.jp/Form/Product/ProductList.aspx?cat=100003",
+          "note": "Moist ¥2,750 / 泡盛酒かす ¥3,278"
+        }
+      ],
+      "last": {
+        "date": "2026-10-06",
+        "price": 3278,
+        "shop": "首里石鹸 公式"
+      },
+      "next": "2027年2月ごろ",
+      "note": "約4か月ごとに購入。洗顔とまとめて¥8,800を超えると送料無料。",
+      "links": [],
+      "history": [
+        {
+          "d": "2026-12-04",
+          "p": 2750
+        }
+      ]
+    },
+    {
+      "id": "nivea-foam",
+      "cat": "daily",
+      "group": "シェービング",
+      "name": "ニベアメン リッチシェービングフォーム 245g×3個",
+      "spec": "お気に入り",
+      "target": 1280,
+      "targetNote": "1本あたり¥427未満",
+      "offers": [
+        {
+          "shop": "Amazon 3個",
+          "price": 1713,
+          "url": "https://www.amazon.co.jp/dp/B0DK1ZK3F8",
+          "note": "BF 参考¥2,145"
+        },
+        {
+          "shop": "楽天 姫路流通センター 1本",
+          "price": 787,
+          "url": "https://search.rakuten.co.jp/search/mall/%E3%83%8B%E3%83%99%E3%82%A2%E3%83%A1%E3%83%B3+%E3%83%AA%E3%83%83%E3%83%81%E3%82%B7%E3%82%A7%E3%83%BC%E3%83%93%E3%83%B3%E3%82%B0%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0+245g/",
+          "note": "合算¥2,000超で送料無料（3本¥2,361）"
+        }
+      ],
+      "last": {
+        "date": "2026-04-05",
+        "price": 1423,
+        "shop": "Amazon"
+      },
+      "next": "2026年末〜2027年初め",
+      "note": "",
+      "links": [],
+      "history": [
+        {
+          "d": "2026-04-05",
+          "p": 1423
+        },
+        {
+          "d": "2026-11-27",
+          "p": 1713
+        },
+        {
+          "d": "2026-12-04",
+          "p": 787
+        }
+      ]
+    },
+    {
+      "id": "labs-blade",
+      "cat": "daily",
+      "group": "シェービング",
+      "name": "ジレットラボ 角質除去バー搭載 替刃",
+      "spec": "ラボ専用のみ（プログライド等は不可の可能性）",
+      "target": 500,
+      "unit": "個",
+      "targetNote": "1個あたり¥500未満",
+      "offers": [
+        {
+          "shop": "Amazon 12個",
+          "price": 6200,
+          "url": "https://www.amazon.co.jp/dp/B0DBLJJ8FW",
+          "note": "",
+          "qty": 12
+        },
+        {
+          "shop": "Amazon 6個",
+          "price": 4534,
+          "url": "https://www.amazon.co.jp/dp/B0BVT7CKTD",
+          "note": "BF",
+          "qty": 6
+        },
+        {
+          "shop": "価格.com 4個",
+          "price": 2920,
+          "url": "https://search.kakaku.com/%E3%82%B8%E3%83%AC%E3%83%83%E3%83%88%E3%83%A9%E3%83%9C%20%E6%9B%BF%E5%88%83/",
+          "note": "楽天 ハッピーライフスタイルショップ",
+          "qty": 4
+        },
+        {
+          "shop": "価格.com 8個",
+          "price": 4975,
+          "url": "https://search.kakaku.com/%E3%82%B8%E3%83%AC%E3%83%83%E3%83%88%E3%83%A9%E3%83%9C%20%E6%9B%BF%E5%88%83/",
+          "note": "楽天 ハッピーライフスタイルショップ",
+          "qty": 8
+        }
+      ],
+      "last": null,
+      "next": "替刃は未購入。本体付属の1個だけなので早めに",
+      "note": "本体は2025/10に楽天24で購入。",
+      "links": [],
+      "history": [
+        {
+          "d": "2026-11-27",
+          "p": 517
+        },
+        {
+          "d": "2026-12-04",
+          "p": 517
+        }
+      ]
+    },
+    {
+      "id": "silcot",
+      "cat": "daily",
+      "group": "ウェットティッシュ",
+      "name": "シルコット ノンアルコール除菌 詰替 43枚×8個",
+      "spec": "344枚。大容量（4セット・ケース）は対象外",
+      "target": 1000,
+      "targetNote": "8個入1セットで¥1,000未満（クーポン後OK）",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 1003,
+          "url": "https://www.amazon.co.jp/dp/B0CJQNTT8Q",
+          "note": "¥1,180 − 15%OFFクーポン"
+        },
+        {
+          "shop": "楽天24",
+          "price": 1185,
+          "url": "https://search.rakuten.co.jp/search/mall/%E3%82%B7%E3%83%AB%E3%82%B3%E3%83%83%E3%83%88+%E9%99%A4%E8%8F%8C+%E3%83%8E%E3%83%B3%E3%82%A2%E3%83%AB%E3%82%B3%E3%83%BC%E3%83%AB+%E8%A9%B0%E6%9B%BF/",
+          "note": "+送料¥770（単品の場合）"
+        }
+      ],
+      "last": null,
+      "next": "",
+      "note": "過去はピュアウォーター（除菌ではない）を購入。",
+      "links": [],
+      "history": [
+        {
+          "d": "2026-11-24",
+          "p": 1126
+        },
+        {
+          "d": "2026-12-01",
+          "p": 1003
+        },
+        {
+          "d": "2026-12-04",
+          "p": 1003
+        }
+      ]
+    },
+    {
+      "id": "raiju-v3",
+      "cat": "want",
+      "group": "PS5 背面ボタン付きコントローラー",
+      "name": "Razer Raiju V3 Pro",
+      "spec": "PS5公式ライセンス・背面4＋2・TMRスティック・無線36時間",
+      "target": 25000,
+      "targetNote": "¥25,000未満",
+      "offers": [
+        {
+          "shop": "Amazon 黒",
+          "price": 26280,
+          "url": "https://www.amazon.co.jp/dp/B0FW7NZ1K2",
+          "note": "BF 定価¥32,980"
+        },
+        {
+          "shop": "Amazon 白",
+          "price": 26280,
+          "url": "https://www.amazon.co.jp/dp/B0FW76GPDD",
+          "note": "BF"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-11-27",
+          "p": 26280
+        },
+        {
+          "d": "2026-12-04",
+          "p": 26280
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "victrix-bfg",
+      "cat": "want",
+      "group": "PS5 背面ボタン付きコントローラー",
+      "name": "Victrix Pro BFG（PS5）",
+      "spec": "SONY公式ライセンス・モジュール交換式",
+      "target": 19000,
+      "targetNote": "¥19,000未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 20800,
+          "url": "https://www.amazon.co.jp/dp/B0B9LDPXBF",
+          "note": "BF 参考¥26,928"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-11-27",
+          "p": 20800
+        },
+        {
+          "d": "2026-12-04",
+          "p": 20800
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "dse",
+      "cat": "want",
+      "group": "PS5 背面ボタン付きコントローラー",
+      "name": "SONY DualSense Edge CFI-ZCP2J",
+      "spec": "純正。ハプティクス・アダプティブトリガー対応",
+      "target": 26000,
+      "targetNote": "¥26,000未満",
+      "offers": [
+        {
+          "shop": "価格.com",
+          "price": 27980,
+          "url": "https://search.kakaku.com/DualSense%20Edge%20CFI-ZCP2J/",
+          "note": "全10店舗"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-11-27",
+          "p": 27979
+        },
+        {
+          "d": "2026-12-01",
+          "p": 27979
+        },
+        {
+          "d": "2026-12-04",
+          "p": 27980
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "wolverine-v2",
+      "cat": "want",
+      "group": "PS5 背面ボタン付きコントローラー",
+      "name": "Razer Wolverine V2 Pro",
+      "spec": "PS5公式ライセンス・旧世代（2023）",
+      "target": 20000,
+      "targetNote": "白で¥20,000未満",
+      "offers": [
+        {
+          "shop": "価格.com 白",
+          "price": 21780,
+          "url": "https://search.kakaku.com/Wolverine%20V2%20Pro%20PS5/",
+          "note": ""
+        },
+        {
+          "shop": "Amazon 黒",
+          "price": 29800,
+          "url": "https://www.amazon.co.jp/dp/B0BZ35CX26",
+          "note": "価格.com 黒 ¥27,800"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-11-27",
+          "p": 21780
+        },
+        {
+          "d": "2026-12-01",
+          "p": 21780
+        },
+        {
+          "d": "2026-12-04",
+          "p": 21780
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "nacon-r5",
+      "cat": "want",
+      "group": "PS5 背面ボタン付きコントローラー",
+      "name": "NACON Revolution 5 Pro",
+      "spec": "SONYライセンス",
+      "target": 25000,
+      "targetNote": "¥25,000未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 25900,
+          "url": "https://www.amazon.co.jp/dp/B0DDPLWGWQ",
+          "note": "¥29,900 − ¥4,000クーポン"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-11-27",
+          "p": 29900
+        },
+        {
+          "d": "2026-12-01",
+          "p": 25900
+        },
+        {
+          "d": "2026-12-04",
+          "p": 25900
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "sc-gn01",
+      "cat": "want",
+      "group": "ネックスピーカー",
+      "name": "Panasonic SC-GN01",
+      "spec": "ゲーミング・有線",
+      "target": 17000,
+      "targetNote": "¥17,000未満",
+      "offers": [
+        {
+          "shop": "価格.com",
+          "price": 17380,
+          "url": "https://search.kakaku.com/Panasonic%20SC-GN01/",
+          "note": "全4店舗"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-11-27",
+          "p": 19642
+        },
+        {
+          "d": "2026-12-04",
+          "p": 17380
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "ht-an7",
+      "cat": "want",
+      "group": "ネックスピーカー",
+      "name": "SONY HT-AN7",
+      "spec": "BRAVIA Theatre U・ワイヤレス",
+      "target": 28000,
+      "targetNote": "¥28,000未満",
+      "offers": [
+        {
+          "shop": "価格.com",
+          "price": 29479,
+          "url": "https://search.kakaku.com/SONY%20HT-AN7/",
+          "note": "全28店舗"
+        },
+        {
+          "shop": "Amazon",
+          "price": 31509,
+          "url": "https://www.amazon.co.jp/dp/B0D1N1YZL1",
+          "note": "参考¥39,600"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-11-27",
+          "p": 30101
+        },
+        {
+          "d": "2026-12-01",
+          "p": 31509
+        },
+        {
+          "d": "2026-12-04",
+          "p": 29479
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "srs-ns7",
+      "cat": "want",
+      "group": "ネックスピーカー",
+      "name": "SONY SRS-NS7",
+      "spec": "ワイヤレス・360立体音響",
+      "target": 28000,
+      "targetNote": "¥28,000未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 25800,
+          "url": "https://www.amazon.co.jp/dp/B09J4R54WL",
+          "note": "参考¥28,480・残り1点"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-11-27",
+          "p": 31800
+        },
+        {
+          "d": "2026-12-01",
+          "p": 24700
+        },
+        {
+          "d": "2026-12-04",
+          "p": 25800
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "srs-nb10",
+      "cat": "want",
+      "group": "ネックスピーカー",
+      "name": "SONY SRS-NB10",
+      "spec": "ワイヤレス・通話向け",
+      "target": 13000,
+      "targetNote": "¥13,000未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 13500,
+          "url": "https://www.amazon.co.jp/dp/B098JYML3Y",
+          "note": ""
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-11-27",
+          "p": 13000
+        },
+        {
+          "d": "2026-12-01",
+          "p": 13636
+        },
+        {
+          "d": "2026-12-04",
+          "p": 13500
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "sc-wn10",
+      "cat": "want",
+      "group": "ネックスピーカー",
+      "name": "Panasonic SC-WN10",
+      "spec": "ワイヤレス",
+      "target": 13000,
+      "targetNote": "¥13,000未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 14800,
+          "url": "https://www.amazon.co.jp/dp/B09DRTBXH6",
+          "note": "残り1点"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-11-27",
+          "p": 14800
+        },
+        {
+          "d": "2026-12-04",
+          "p": 14800
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "mini-m6",
+      "cat": "want",
+      "group": "Mac mini",
+      "name": "Mac mini M6 16GB/256GB",
+      "spec": "現行モデル・新品／未使用品",
+      "target": 125000,
+      "targetNote": "¥125,000未満",
+      "offers": [
+        {
+          "shop": "Amazon 新品",
+          "price": 133800,
+          "url": "https://www.amazon.co.jp/dp/B0HGH1RV1L",
+          "note": "特選タイムセール 参考¥149,800"
+        },
+        {
+          "shop": "イオシス 中古A",
+          "price": 129800,
+          "url": "https://iosys.co.jp/items?q=Mac+mini+M6",
+          "note": ""
+        },
+        {
+          "shop": "イオシス 未使用品",
+          "price": 144800,
+          "url": "https://iosys.co.jp/items?q=Mac+mini+M6",
+          "note": ""
+        }
+      ],
+      "links": [
+        {
+          "label": "Apple整備済製品（Mac mini）",
+          "url": "https://www.apple.com/jp/shop/refurbished/mac/mac-mini"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-11-28",
+          "p": 133800
+        },
+        {
+          "d": "2026-12-04",
+          "p": 129800
+        }
+      ],
+      "note": "今は新品の方が未使用品より安い"
+    },
+    {
+      "id": "mini-m4",
+      "cat": "want",
+      "group": "Mac mini",
+      "name": "Mac mini M4 16GB/256GB",
+      "spec": "1つ前の世代・中古（安さ重視）",
+      "target": 110000,
+      "targetNote": "Aランク以上で¥110,000未満",
+      "offers": [
+        {
+          "shop": "イオシス 中古A",
+          "price": 124800,
+          "url": "https://iosys.co.jp/items?q=Mac+mini+M4",
+          "note": "Bランク ¥119,800"
+        },
+        {
+          "shop": "イオシス 未使用品",
+          "price": 134800,
+          "url": "https://iosys.co.jp/items?q=Mac+mini+M4",
+          "note": ""
+        }
+      ],
+      "links": [
+        {
+          "label": "じゃんぱら",
+          "url": "https://www.janpara.co.jp/sale/search/result/?KEYWORDS=Mac+mini+M4"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-11-28",
+          "p": 124800
+        },
+        {
+          "d": "2026-12-04",
+          "p": 124800
+        }
+      ],
+      "note": "目安はAランク以上の値段で判定。使用感ありのBランクなら¥119,800から"
+    },
+    {
+      "id": "t248r",
+      "cat": "want",
+      "group": "PS5対応ハンコン",
+      "name": "Thrustmaster T248R",
+      "spec": "2025/9発売・T248後継",
+      "target": 28000,
+      "targetNote": "¥28,000未満",
+      "offers": [
+        {
+          "shop": "価格.com",
+          "price": 34100,
+          "url": "https://search.kakaku.com/Thrustmaster%20T248R/",
+          "note": "全7店舗"
+        },
+        {
+          "shop": "Amazon",
+          "price": 42800,
+          "url": "https://www.amazon.co.jp/dp/B0FPQKS5J9",
+          "note": "KURO STORE販売（Amazon本体なし）"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-11-27",
+          "p": 31000
+        },
+        {
+          "d": "2026-12-04",
+          "p": 34100
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "g29",
+      "cat": "want",
+      "group": "PS5対応ハンコン",
+      "name": "Logicool G29（Amazon限定）",
+      "spec": "LPRC-15000d",
+      "target": 28000,
+      "targetNote": "¥28,000未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 32800,
+          "url": "https://www.amazon.co.jp/dp/B07B9HR5CR",
+          "note": "BF 参考¥50,500"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-11-27",
+          "p": 32800
+        },
+        {
+          "d": "2026-12-04",
+          "p": 32800
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "g923",
+      "cat": "want",
+      "group": "PS5対応ハンコン",
+      "name": "Logicool G923（PS版）",
+      "spec": "TRUEFORCE",
+      "target": 38000,
+      "targetNote": "¥38,000未満",
+      "offers": [
+        {
+          "shop": "価格.com",
+          "price": 42687,
+          "url": "https://search.kakaku.com/G923%20PS/",
+          "note": ""
+        },
+        {
+          "shop": "Amazon",
+          "price": 43118,
+          "url": "https://www.amazon.co.jp/dp/B08GFKV3SH",
+          "note": ""
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-11-27",
+          "p": 42687
+        },
+        {
+          "d": "2026-12-04",
+          "p": 42687
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "t128",
+      "cat": "want",
+      "group": "PS5対応ハンコン",
+      "name": "Thrustmaster T128（入門）",
+      "spec": "",
+      "target": 24000,
+      "targetNote": "¥24,000未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 28282,
+          "url": "https://www.amazon.co.jp/dp/B0BNH8HXLG",
+          "note": "参考¥38,000"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-11-27",
+          "p": 28282
+        },
+        {
+          "d": "2026-12-04",
+          "p": 28282
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "heat-glove-cf",
+      "cat": "want",
+      "group": "ヒーター手袋",
+      "name": "電熱グローブ 両面発熱（カーボンプロテクター）",
+      "spec": "11.1V・左右独立バッテリー・手のひら/甲切替・スマホ対応・防水・洗濯可",
+      "target": 8500,
+      "targetNote": "¥8,500未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 9980,
+          "url": "https://www.amazon.co.jp/dp/B0HFVRYHR5",
+          "note": ""
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-11-30",
+          "p": 9980
+        },
+        {
+          "d": "2026-12-04",
+          "p": 9980
+        }
+      ],
+      "note": "洗濯◎：水洗い可・洗濯ネット付き（洗濯機OKと明記）。★4.4（415件）低評価6%。本命。生地はやや厚め・サイズは小さめ（普段Mなら L がジャスト）"
+    },
+    {
+      "id": "heat-glove-rcf11",
+      "cat": "want",
+      "group": "ヒーター手袋",
+      "name": "電熱グローブ R-CF11",
+      "spec": "11.1V・発熱エリア切替・PSE・袖口広め",
+      "target": 8500,
+      "targetNote": "¥8,500未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 9980,
+          "url": "https://www.amazon.co.jp/dp/B0HF85YWMC",
+          "note": ""
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-11-30",
+          "p": 9980
+        },
+        {
+          "d": "2026-12-04",
+          "p": 9980
+        }
+      ],
+      "note": "洗濯△：洗濯ネットは付属するが、洗い方の説明がページにない。★4.3（174件）。腕時計の上からはめやすい。ゴワつき・バッテリー残量が見えない"
+    },
+    {
+      "id": "heat-glove-20k",
+      "cat": "want",
+      "group": "ヒーター手袋",
+      "name": "電熱グローブ 20000mAhバッテリー付き",
+      "spec": "大容量バッテリー・タッチ対応・手首ベルト",
+      "target": 6000,
+      "targetNote": "¥6,000未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 6909,
+          "url": "https://www.amazon.co.jp/dp/B0HCCC44T1",
+          "note": "LZL brome販売"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-11-30",
+          "p": 6909
+        },
+        {
+          "d": "2026-12-04",
+          "p": 6909
+        }
+      ],
+      "note": "洗濯◎：手洗い＋洗濯機洗いOKと明記。「洗っても問題なく使えた」レビューあり。★4.3（379件）だが★1が8%。サイズ・操作性・生地の質は賛否あり。安さ重視"
+    },
+    {
+      "id": "tb-mxergo-s",
+      "cat": "want",
+      "group": "トラックボール",
+      "name": "ロジクール MX ERGO S（Amazon限定 MXTB2d）",
+      "spec": "親指・静音・USB-C充電・角度0/20°・2台切替・Mac/Win",
+      "target": 13500,
+      "targetNote": "¥13,500未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 12980,
+          "url": "https://www.amazon.co.jp/dp/B0D9Y1SNQT",
+          "note": "BF 参考¥17,434・12/7まで"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-01",
+          "p": 12980
+        },
+        {
+          "d": "2026-12-04",
+          "p": 12980
+        }
+      ],
+      "note": "★4.4（1,196件）★1+2 7%。本命。BFで-26%（通常約¥17,500）。設定ソフト Logi Options+ が必要・充電ケーブルは付属しない"
+    },
+    {
+      "id": "tb-m575s",
+      "cat": "want",
+      "group": "トラックボール",
+      "name": "ロジクール M575S（Amazon限定 M575SPd）",
+      "spec": "親指・静音・単3電池・Bluetooth/Bolt",
+      "target": 5000,
+      "targetNote": "¥5,000未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 4980,
+          "url": "https://www.amazon.co.jp/dp/B0D9Y1J4NH",
+          "note": "BF 参考¥6,983・12/7まで"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-01",
+          "p": 4980
+        },
+        {
+          "d": "2026-12-04",
+          "p": 4980
+        }
+      ],
+      "note": "★4.3（2,850件）★1+2 9%。安さ重視。BFで-29%（通常¥6,983）。標準ボールの操作感はやや物足りないという声あり・慣れが必要"
+    },
+    {
+      "id": "tb-slimblade-pro",
+      "cat": "want",
+      "group": "トラックボール",
+      "name": "ケンジントン SlimBlade Pro",
+      "spec": "人差し指・大玉・ボール回転でスクロール・充電式",
+      "target": 10000,
+      "targetNote": "¥10,000未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 11076,
+          "url": "https://www.amazon.co.jp/dp/B0C5QP55YX",
+          "note": "BF 参考¥13,774"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-01",
+          "p": 11076
+        },
+        {
+          "d": "2026-12-04",
+          "p": 11076
+        }
+      ],
+      "note": "★4.2（526件）★1+2 12%。クリック音・シングルクリックの挙動に不満の声"
+    },
+    {
+      "id": "tb-expert-mouse",
+      "cat": "want",
+      "group": "トラックボール",
+      "name": "ケンジントン Expert Mouse ワイヤレス K72359JP",
+      "spec": "人差し指・55mm大玉・スクロールリング",
+      "target": 9500,
+      "targetNote": "¥9,500未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 10913,
+          "url": "https://www.amazon.co.jp/dp/B01BXS17N6",
+          "note": ""
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-01",
+          "p": 10913
+        },
+        {
+          "d": "2026-12-04",
+          "p": 10913
+        }
+      ],
+      "note": "★4.2（740件）★1+2 8%。スクロールリングに個体差あり"
+    },
+    {
+      "id": "cam-action6",
+      "cat": "want",
+      "group": "車載動画 カメラ",
+      "name": "DJI Osmo Action 6 エッセンシャルコンボ",
+      "spec": "最新・車載撮影の画質評価が高い・DJI Mic直結",
+      "target": 55000,
+      "targetNote": "¥55,000未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 59730,
+          "url": "https://www.amazon.co.jp/dp/B0FNMP8LZX",
+          "note": ""
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-01",
+          "p": 59730
+        },
+        {
+          "d": "2026-12-04",
+          "p": 59730
+        }
+      ],
+      "note": "★4.4（904件）★1が8%。動作・価格は賛否"
+    },
+    {
+      "id": "cam-action5pro",
+      "cat": "want",
+      "group": "車載動画 カメラ",
+      "name": "DJI Osmo Action 5 Pro Essentialコンボ",
+      "spec": "1つ前・操作が簡単・夜も強い・DJI Mic直結",
+      "target": 45000,
+      "targetNote": "¥45,000未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 49170,
+          "url": "https://www.amazon.co.jp/dp/B0DS2DF5S5",
+          "note": ""
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-01",
+          "p": 49170
+        },
+        {
+          "d": "2026-12-04",
+          "p": 49170
+        }
+      ],
+      "note": "★4.5（2,039件）★1+2 8%。コスパ本命。バッテリー持ちは賛否"
+    },
+    {
+      "id": "cam-acepro2",
+      "cat": "want",
+      "group": "車載動画 カメラ",
+      "name": "Insta360 Ace Pro 2",
+      "spec": "8K・夜間に強い・デュアルバッテリー",
+      "target": 48000,
+      "targetNote": "¥48,000未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 51900,
+          "url": "https://www.amazon.co.jp/dp/B0DJW2QF43",
+          "note": "BF 参考¥61,000"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-01",
+          "p": 51900
+        },
+        {
+          "d": "2026-12-04",
+          "p": 51900
+        }
+      ],
+      "note": "★4.6（666件）★1+2 6%。BF -15%。マイクはInsta360 Mic Air 等"
+    },
+    {
+      "id": "cam-x5",
+      "cat": "want",
+      "group": "車載動画 カメラ",
+      "name": "Insta360 X5 エッセンシャルキット",
+      "spec": "360度・1台で車内と前方を同時に撮って後から画角を決める",
+      "target": 75000,
+      "targetNote": "¥75,000未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 81400,
+          "url": "https://www.amazon.co.jp/dp/B0DZCC9383",
+          "note": "BF 参考¥101,800"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-01",
+          "p": 81400
+        },
+        {
+          "d": "2026-12-04",
+          "p": 81400
+        }
+      ],
+      "note": "★4.6（1,279件）★1+2 5%。BF -20%。編集は慣れが必要・データが重い"
+    },
+    {
+      "id": "mount-neewer3",
+      "cat": "want",
+      "group": "車載動画 マイク・固定具",
+      "name": "NEEWER 吸盤カメラマウント 3インチ",
+      "spec": "窓・ボディ用の吸盤",
+      "target": 2500,
+      "targetNote": "¥2,500未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 2913,
+          "url": "https://www.amazon.co.jp/dp/B0D8TFCMYS",
+          "note": "BF"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-01",
+          "p": 2913
+        },
+        {
+          "d": "2026-12-04",
+          "p": 2913
+        }
+      ],
+      "note": "★4.4（769件）。固定力は好評。フロントガラスの運転視界には付けない"
+    },
+    {
+      "id": "mount-ulanzi-r094",
+      "cat": "want",
+      "group": "車載動画 マイク・固定具",
+      "name": "Ulanzi R094 スーパークランプ",
+      "spec": "ヘッドレストの棒・アシストグリップ等に挟む",
+      "target": 1500,
+      "targetNote": "¥1,500未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 1727,
+          "url": "https://www.amazon.co.jp/dp/B08LCZ2X7M",
+          "note": "BF"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-01",
+          "p": 1727
+        },
+        {
+          "d": "2026-12-04",
+          "p": 1727
+        }
+      ],
+      "note": "★4.3（1,267件）。強く締めないとずれる"
+    },
+    {
+      "id": "mount-tackform",
+      "cat": "want",
+      "group": "車載動画 マイク・固定具",
+      "name": "Tackform ヘッドレストマウント",
+      "spec": "運転席後ろから肩越しPOV（ハンドル・シフト操作）",
+      "target": 9000,
+      "targetNote": "¥9,000未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 10680,
+          "url": "https://www.amazon.co.jp/dp/B00XIB6SK4",
+          "note": ""
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-01",
+          "p": 10680
+        },
+        {
+          "d": "2026-12-04",
+          "p": 10680
+        }
+      ],
+      "note": "★4.2（440件）。頑丈・高め・ネジ締めが面倒"
+    },
+    {
+      "id": "mic3-tx",
+      "cat": "want",
+      "group": "車載動画 マイク・固定具",
+      "name": "DJI Mic 3 トランスミッター（単体）",
+      "spec": "排気音用本命。32bitフロート内部録音で音割れしない・Action 5 Pro/6 に受信機なしで直結",
+      "target": 13000,
+      "targetNote": "¥13,000未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 14300,
+          "url": "https://www.amazon.co.jp/dp/B0F99D67FQ",
+          "note": ""
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-01",
+          "p": 14300
+        },
+        {
+          "d": "2026-12-04",
+          "p": 14300
+        }
+      ],
+      "note": "★4.5（559件）。マフラー付近に固定して内部録音、カメラ側にも同時に入る。ノイズキャンセルはOFFで録る"
+    },
+    {
+      "id": "mic3-set",
+      "cat": "want",
+      "group": "車載動画 マイク・固定具",
+      "name": "DJI Mic 3（2TX+RX+充電ケース）",
+      "spec": "排気音＋車内の声を同時に",
+      "target": 38000,
+      "targetNote": "¥38,000未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 43890,
+          "url": "https://www.amazon.co.jp/dp/B0F995J8FR",
+          "note": "参考¥52,250"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-01",
+          "p": 43890
+        },
+        {
+          "d": "2026-12-04",
+          "p": 43890
+        }
+      ],
+      "note": "★4.6（1,853件）★1+2 7%。BF -16%"
+    },
+    {
+      "id": "rode-go3",
+      "cat": "want",
+      "group": "車載動画 マイク・固定具",
+      "name": "RODE Wireless GO（第3世代）",
+      "spec": "32bit float オンボード録音・DJI以外のカメラでも使える",
+      "target": 28000,
+      "targetNote": "¥28,000未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 31956,
+          "url": "https://www.amazon.co.jp/dp/B0DN1PGH94",
+          "note": "参考¥40,700"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-01",
+          "p": 31956
+        },
+        {
+          "d": "2026-12-04",
+          "p": 31956
+        }
+      ],
+      "note": "★4.5（555件）。BF -21%"
+    },
+    {
+      "id": "zoom-h1e",
+      "cat": "want",
+      "group": "車載動画 マイク・固定具",
+      "name": "ZOOM H1essential",
+      "spec": "32bitフロートのハンディレコーダー（ステレオ）",
+      "target": 11500,
+      "targetNote": "¥11,500未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 12781,
+          "url": "https://www.amazon.co.jp/dp/B0CSL4PXDV",
+          "note": "残り3点"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-01",
+          "p": 13000
+        },
+        {
+          "d": "2026-12-04",
+          "p": 12781
+        }
+      ],
+      "note": "★4.1（1,522件）。音割れしない。電池の減りが早い。カメラとは別録りで後で合わせる"
+    },
+    {
+      "id": "mic3-windmuff",
+      "cat": "want",
+      "group": "車載動画 マイク・固定具",
+      "name": "DJI Mic 3用 ファー風防（デッドキャット）2個",
+      "spec": "走行風のゴォーを減らす",
+      "target": 3500,
+      "targetNote": "¥3,500未満",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 4051,
+          "url": "https://www.amazon.co.jp/dp/B0G28QBC5C",
+          "note": ""
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-01",
+          "p": 3950
+        },
+        {
+          "d": "2026-12-04",
+          "p": 4051
+        }
+      ],
+      "note": "★4.1（17件）。純正スポンジより屋外で効く。レビュー少なめ"
+    },
+    {
+      "id": "glass-kiirobin",
+      "cat": "want",
+      "group": "MAZDA3 ガラス撥水・露対策",
+      "name": "プロスタッフ キイロビン ゴールド 200g",
+      "spec": "油膜取り。撥水の前に1回",
+      "target": 950,
+      "targetNote": "¥950未満（普段 ¥860前後、1月に¥750。11月から¥1,082に値上がり中）",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 1082,
+          "url": "https://www.amazon.co.jp/dp/B00T47QWX4",
+          "note": ""
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-02",
+          "p": 1082
+        },
+        {
+          "d": "2026-12-04",
+          "p": 1082
+        }
+      ],
+      "note": "★4.2（15,104件）、★1は3%"
+    },
+    {
+      "id": "glass-chogaraco",
+      "cat": "want",
+      "group": "MAZDA3 ガラス撥水・露対策",
+      "name": "ソフト99 超ガラコ 70ml",
+      "spec": "全ガラス外側の撥水。約1年持続（メーカー表記）",
+      "target": 1550,
+      "targetNote": "¥1,550未満（普段 ¥1,510前後（Keepa 1年）。今は¥1,673に値上がり中）",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 1673,
+          "url": "https://www.amazon.co.jp/dp/B000WAMI76",
+          "note": ""
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-02",
+          "p": 1673
+        },
+        {
+          "d": "2026-12-04",
+          "p": 1673
+        }
+      ],
+      "note": "★4.2（20,822件・ガラコシリーズ合算）"
+    },
+    {
+      "id": "glass-mirrorzero",
+      "cat": "want",
+      "group": "MAZDA3 ガラス撥水・露対策",
+      "name": "ソフト99 ガラコ ミラーコートZERO 40ml",
+      "spec": "ドアミラー撥水。スプレー式、約10枚分",
+      "target": 1000,
+      "targetNote": "¥1,000未満（11月発売の新商品で値動きの記録なし）",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 1166,
+          "url": "https://www.amazon.co.jp/dp/B0HRF3D7W3",
+          "note": ""
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-02",
+          "p": 1166
+        },
+        {
+          "d": "2026-12-04",
+          "p": 1166
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "glass-fukupika",
+      "cat": "want",
+      "group": "MAZDA3 ガラス撥水・露対策",
+      "name": "ソフト99 窓フクピカジェル くもり止め 80ml",
+      "spec": "内窓くもり止め（任意）",
+      "target": 600,
+      "targetNote": "¥600未満（普段 ¥630〜656、底値 ¥590（3〜4月））",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 656,
+          "url": "https://www.amazon.co.jp/dp/B07NJSLVKB",
+          "note": ""
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-02",
+          "p": 656
+        },
+        {
+          "d": "2026-12-04",
+          "p": 656
+        }
+      ],
+      "note": "★3.6（278件）、★1が10%"
+    },
+    {
+      "id": "wiper-nwb-graphite",
+      "cat": "want",
+      "group": "MAZDA3 ガラス撥水・露対策",
+      "name": "NWB グラファイト替えゴム MF65GN/MF43GN 左右",
+      "spec": "650/425mm、MAZDA3 BPFJ3R 2019.5〜適合と記載",
+      "target": 1950,
+      "targetNote": "¥1,950未満（9月まで ¥1,904 → 10月から ¥1,979）",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 1979,
+          "url": "https://www.amazon.co.jp/dp/B0FG77Y5PY",
+          "note": ""
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-02",
+          "p": 1979
+        },
+        {
+          "d": "2026-12-04",
+          "p": 1979
+        }
+      ],
+      "note": "撥水後にビビったら。撥水コート付きではなくグラファイトを選ぶ（超ガラコに被膜を重ねない）。★5.0（4件）"
+    },
+    {
+      "id": "inner-exclear-cleaner",
+      "cat": "want",
+      "group": "MAZDA3 ガラス撥水・露対策",
+      "name": "カーメイト エクスクリア 内窓用ガラスクリーナー（クロス付）",
+      "spec": "内窓の手アカ・皮脂汚れを落とす。くもりの元を断つ",
+      "target": 660,
+      "targetNote": "¥660未満（1年ずっと¥655で固定。いつ買っても同じ）",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 655,
+          "url": "https://www.amazon.co.jp/dp/B00AIJOM5C",
+          "note": "発送まで1〜2か月"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-02",
+          "p": 655
+        },
+        {
+          "d": "2026-12-04",
+          "p": 655
+        }
+      ],
+      "note": "★4.0（2,337件）、★1は3%。拭きスジが出にくいと好評"
+    },
+    {
+      "id": "inner-360wiper",
+      "cat": "want",
+      "group": "MAZDA3 ガラス撥水・露対策",
+      "name": "カーメイト フ360ワイパー（柄付き内窓ワイパー）",
+      "spec": "寝たフロントガラスの奥まで届く",
+      "target": 1300,
+      "targetNote": "¥1,300未満（普段 ¥1,400〜1,550。今の¥1,291は1年の最安）",
+      "offers": [
+        {
+          "shop": "Amazon",
+          "price": 1291,
+          "url": "https://www.amazon.co.jp/dp/B077V57RY7",
+          "note": "BF 参考¥2,035"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-02",
+          "p": 1291
+        },
+        {
+          "d": "2026-12-04",
+          "p": 1291
+        }
+      ],
+      "note": "★3.8（2,853件）、★1は4%。弱点はクロスがズレやすいこと"
+    }
+  ]
 }
